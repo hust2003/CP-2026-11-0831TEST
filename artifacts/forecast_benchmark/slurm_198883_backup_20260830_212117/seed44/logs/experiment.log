@@ -1,0 +1,324 @@
+2026-08-30 17:45:16 | INFO | Experiment started: /home/ud202670025/CP-202611-upgraded-deep-learning/cp-202611/artifacts/forecast_benchmark/slurm_198883/seed44
+2026-08-30 17:45:16 | INFO | Arguments: {"cpu_threads": 16, "data": "tests/fixtures/trnsys_beijing_office.json", "data_mode": "circular_longest", "device": "cuda", "full_year": false, "gpu_id": 0, "log_level": "INFO", "models": "persistence,seasonal,xgboost,tcn,tft", "num_workers": 4, "output_dir": "/home/ud202670025/CP-202611-upgraded-deep-learning/cp-202611/artifacts/forecast_benchmark/slurm_198883/seed44", "precision": "bf16-mixed", "seed": 44, "stride": 48, "tcn_batch_size": 256, "tcn_epochs": 100, "tft_batch_size": 256, "tft_devices": "0", "tft_epochs": 100, "weather_mode": "oracle", "xgb_estimators": 250, "xgb_horizon_jobs": 8}
+2026-08-30 17:45:17 | INFO | generated new fontManager
+2026-08-30 17:45:17 | INFO | Data ready | mode=circular_longest selected=4200h train=2940h validation=630h test=630h | elapsed=00:00:01
+2026-08-30 17:45:17 | INFO | XGBoost training started | estimators=250 CPU threads=16 horizon jobs=8
+2026-08-30 17:45:21 | INFO | XGBoost horizons 1/48 (last h=1) | elapsed=00:00:01 ETA=00:01:08
+2026-08-30 17:45:21 | INFO | XGBoost horizons 2/48 (last h=8) | elapsed=00:00:01 ETA=00:00:34
+2026-08-30 17:45:21 | INFO | XGBoost horizons 3/48 (last h=5) | elapsed=00:00:02 ETA=00:00:23
+2026-08-30 17:45:21 | INFO | XGBoost horizons 4/48 (last h=2) | elapsed=00:00:02 ETA=00:00:17
+2026-08-30 17:45:21 | INFO | XGBoost horizons 5/48 (last h=4) | elapsed=00:00:02 ETA=00:00:14
+2026-08-30 17:45:21 | INFO | XGBoost horizons 6/48 (last h=7) | elapsed=00:00:02 ETA=00:00:11
+2026-08-30 17:45:21 | INFO | XGBoost horizons 7/48 (last h=6) | elapsed=00:00:02 ETA=00:00:10
+2026-08-30 17:45:21 | INFO | XGBoost horizons 8/48 (last h=3) | elapsed=00:00:02 ETA=00:00:08
+2026-08-30 17:45:22 | INFO | XGBoost horizons 9/48 (last h=9) | elapsed=00:00:03 ETA=00:00:12
+2026-08-30 17:45:23 | INFO | XGBoost horizons 10/48 (last h=10) | elapsed=00:00:03 ETA=00:00:11
+2026-08-30 17:45:23 | INFO | XGBoost horizons 11/48 (last h=11) | elapsed=00:00:03 ETA=00:00:10
+2026-08-30 17:45:23 | INFO | XGBoost horizons 12/48 (last h=13) | elapsed=00:00:03 ETA=00:00:09
+2026-08-30 17:45:23 | INFO | XGBoost horizons 13/48 (last h=14) | elapsed=00:00:03 ETA=00:00:08
+2026-08-30 17:45:23 | INFO | XGBoost horizons 14/48 (last h=12) | elapsed=00:00:03 ETA=00:00:08
+2026-08-30 17:45:23 | INFO | XGBoost horizons 15/48 (last h=15) | elapsed=00:00:03 ETA=00:00:07
+2026-08-30 17:45:23 | INFO | XGBoost horizons 16/48 (last h=16) | elapsed=00:00:03 ETA=00:00:06
+2026-08-30 17:45:24 | INFO | XGBoost horizons 17/48 (last h=17) | elapsed=00:00:04 ETA=00:00:08
+2026-08-30 17:45:24 | INFO | XGBoost horizons 18/48 (last h=18) | elapsed=00:00:04 ETA=00:00:07
+2026-08-30 17:45:24 | INFO | XGBoost horizons 19/48 (last h=20) | elapsed=00:00:04 ETA=00:00:07
+2026-08-30 17:45:24 | INFO | XGBoost horizons 20/48 (last h=19) | elapsed=00:00:05 ETA=00:00:06
+2026-08-30 17:45:24 | INFO | XGBoost horizons 21/48 (last h=23) | elapsed=00:00:05 ETA=00:00:06
+2026-08-30 17:45:24 | INFO | XGBoost horizons 22/48 (last h=22) | elapsed=00:00:05 ETA=00:00:05
+2026-08-30 17:45:24 | INFO | XGBoost horizons 23/48 (last h=21) | elapsed=00:00:05 ETA=00:00:05
+2026-08-30 17:45:24 | INFO | XGBoost horizons 24/48 (last h=24) | elapsed=00:00:05 ETA=00:00:05
+2026-08-30 17:45:25 | INFO | XGBoost horizons 25/48 (last h=25) | elapsed=00:00:06 ETA=00:00:05
+2026-08-30 17:45:25 | INFO | XGBoost horizons 26/48 (last h=26) | elapsed=00:00:06 ETA=00:00:05
+2026-08-30 17:45:26 | INFO | XGBoost horizons 27/48 (last h=30) | elapsed=00:00:06 ETA=00:00:05
+2026-08-30 17:45:26 | INFO | XGBoost horizons 28/48 (last h=29) | elapsed=00:00:06 ETA=00:00:04
+2026-08-30 17:45:26 | INFO | XGBoost horizons 29/48 (last h=27) | elapsed=00:00:06 ETA=00:00:04
+2026-08-30 17:45:26 | INFO | XGBoost horizons 30/48 (last h=31) | elapsed=00:00:06 ETA=00:00:04
+2026-08-30 17:45:26 | INFO | XGBoost horizons 31/48 (last h=32) | elapsed=00:00:06 ETA=00:00:03
+2026-08-30 17:45:26 | INFO | XGBoost horizons 32/48 (last h=28) | elapsed=00:00:07 ETA=00:00:03
+2026-08-30 17:45:27 | INFO | XGBoost horizons 33/48 (last h=33) | elapsed=00:00:07 ETA=00:00:03
+2026-08-30 17:45:27 | INFO | XGBoost horizons 34/48 (last h=34) | elapsed=00:00:07 ETA=00:00:03
+2026-08-30 17:45:27 | INFO | XGBoost horizons 35/48 (last h=35) | elapsed=00:00:08 ETA=00:00:03
+2026-08-30 17:45:27 | INFO | XGBoost horizons 36/48 (last h=38) | elapsed=00:00:08 ETA=00:00:03
+2026-08-30 17:45:27 | INFO | XGBoost horizons 37/48 (last h=36) | elapsed=00:00:08 ETA=00:00:02
+2026-08-30 17:45:27 | INFO | XGBoost horizons 38/48 (last h=39) | elapsed=00:00:08 ETA=00:00:02
+2026-08-30 17:45:27 | INFO | XGBoost horizons 39/48 (last h=37) | elapsed=00:00:08 ETA=00:00:02
+2026-08-30 17:45:28 | INFO | XGBoost horizons 40/48 (last h=40) | elapsed=00:00:08 ETA=00:00:02
+2026-08-30 17:45:28 | INFO | XGBoost horizons 41/48 (last h=41) | elapsed=00:00:08 ETA=00:00:01
+2026-08-30 17:45:28 | INFO | XGBoost horizons 42/48 (last h=42) | elapsed=00:00:09 ETA=00:00:01
+2026-08-30 17:45:29 | INFO | XGBoost horizons 43/48 (last h=43) | elapsed=00:00:09 ETA=00:00:01
+2026-08-30 17:45:29 | INFO | XGBoost horizons 44/48 (last h=44) | elapsed=00:00:09 ETA=00:00:01
+2026-08-30 17:45:29 | INFO | XGBoost horizons 45/48 (last h=45) | elapsed=00:00:09 ETA=00:00:01
+2026-08-30 17:45:29 | INFO | XGBoost horizons 46/48 (last h=47) | elapsed=00:00:09 ETA=00:00:00
+2026-08-30 17:45:29 | INFO | XGBoost horizons 47/48 (last h=46) | elapsed=00:00:09 ETA=00:00:00
+2026-08-30 17:45:29 | INFO | XGBoost horizons 48/48 (last h=48) | elapsed=00:00:10 ETA=00:00:00
+2026-08-30 17:45:31 | INFO | XGBoost training finished | elapsed=00:00:12
+2026-08-30 17:45:31 | INFO | XGBoost internal metrics | train RMSE=8.45472 calibration RMSE=35.97022 test RMSE=24.83241
+2026-08-30 17:45:31 | INFO | TCN training started | epochs=100 batch=256 device=cuda:0
+2026-08-30 17:45:38 | INFO | TCN epoch 1 | train=73.463747 val=36.951054 | epoch=00:00:03 elapsed=00:00:03 ETA=00:05:31
+2026-08-30 17:45:38 | INFO | TCN epoch 2 | train=54.934648 val=50.460297 | epoch=00:00:00 elapsed=00:00:04 ETA=00:02:52
+2026-08-30 17:45:38 | INFO | TCN epoch 3 | train=38.501054 val=19.649023 | epoch=00:00:00 elapsed=00:00:04 ETA=00:01:59
+2026-08-30 17:45:38 | INFO | TCN epoch 4 | train=27.274614 val=18.845493 | epoch=00:00:00 elapsed=00:00:04 ETA=00:01:32
+2026-08-30 17:45:38 | INFO | TCN epoch 5 | train=24.840658 val=19.713402 | epoch=00:00:00 elapsed=00:00:04 ETA=00:01:16
+2026-08-30 17:45:38 | INFO | TCN epoch 6 | train=24.264320 val=19.937029 | epoch=00:00:00 elapsed=00:00:04 ETA=00:01:05
+2026-08-30 17:45:39 | INFO | TCN epoch 7 | train=24.050954 val=20.879698 | epoch=00:00:00 elapsed=00:00:04 ETA=00:00:58
+2026-08-30 17:45:39 | INFO | TCN epoch 8 | train=24.274779 val=19.946127 | epoch=00:00:00 elapsed=00:00:04 ETA=00:00:52
+2026-08-30 17:45:39 | INFO | TCN epoch 9 | train=24.190266 val=21.342667 | epoch=00:00:00 elapsed=00:00:05 ETA=00:00:47
+2026-08-30 17:45:39 | INFO | TCN epoch 10 | train=24.128482 val=19.393026 | epoch=00:00:00 elapsed=00:00:05 ETA=00:00:43
+2026-08-30 17:45:39 | INFO | TCN epoch 11 | train=23.846960 val=19.866770 | epoch=00:00:00 elapsed=00:00:05 ETA=00:00:40
+2026-08-30 17:45:39 | INFO | TCN epoch 12 | train=23.828240 val=19.267433 | epoch=00:00:00 elapsed=00:00:05 ETA=00:00:38
+2026-08-30 17:45:39 | INFO | TCN epoch 13 | train=23.803626 val=19.331978 | epoch=00:00:00 elapsed=00:00:05 ETA=00:00:35
+2026-08-30 17:45:40 | INFO | TCN epoch 14 | train=23.528001 val=20.459435 | epoch=00:00:00 elapsed=00:00:05 ETA=00:00:34
+2026-08-30 17:45:40 | INFO | TCN epoch 15 | train=23.513830 val=18.679291 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:32
+2026-08-30 17:45:40 | INFO | TCN epoch 16 | train=23.129205 val=18.537277 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:30
+2026-08-30 17:45:40 | INFO | TCN epoch 17 | train=22.925606 val=18.218601 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:29
+2026-08-30 17:45:40 | INFO | TCN epoch 18 | train=22.428003 val=17.602425 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:28
+2026-08-30 17:45:40 | INFO | TCN epoch 19 | train=21.854085 val=16.604246 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:27
+2026-08-30 17:45:41 | INFO | TCN epoch 20 | train=22.164808 val=16.153242 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:26
+2026-08-30 17:45:41 | INFO | TCN epoch 21 | train=21.049556 val=15.862609 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:25
+2026-08-30 17:45:41 | INFO | TCN epoch 22 | train=20.165563 val=14.963217 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:24
+2026-08-30 17:45:41 | INFO | TCN epoch 23 | train=19.157476 val=13.740917 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:23
+2026-08-30 17:45:41 | INFO | TCN epoch 24 | train=18.014369 val=12.771467 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:23
+2026-08-30 17:45:41 | INFO | TCN epoch 25 | train=16.807261 val=11.997080 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:22
+2026-08-30 17:45:42 | INFO | TCN epoch 26 | train=15.831138 val=12.229052 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:21
+2026-08-30 17:45:42 | INFO | TCN epoch 27 | train=15.523983 val=10.988035 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:21
+2026-08-30 17:45:42 | INFO | TCN epoch 28 | train=15.530395 val=11.188517 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:20
+2026-08-30 17:45:42 | INFO | TCN epoch 29 | train=14.588995 val=10.481847 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:19
+2026-08-30 17:45:42 | INFO | TCN epoch 30 | train=13.661090 val=10.341284 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:19
+2026-08-30 17:45:42 | INFO | TCN epoch 31 | train=13.295170 val=10.014971 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:18
+2026-08-30 17:45:43 | INFO | TCN epoch 32 | train=12.687323 val=10.019958 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:18
+2026-08-30 17:45:43 | INFO | TCN epoch 33 | train=12.588060 val=10.274014 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:17
+2026-08-30 17:45:43 | INFO | TCN epoch 34 | train=11.747652 val=9.908997 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:17
+2026-08-30 17:45:43 | INFO | TCN epoch 35 | train=11.407653 val=10.216725 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:17
+2026-08-30 17:45:43 | INFO | TCN epoch 36 | train=11.253713 val=10.083848 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:16
+2026-08-30 17:45:43 | INFO | TCN epoch 37 | train=11.027740 val=10.121262 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:16
+2026-08-30 17:45:44 | INFO | TCN epoch 38 | train=11.080262 val=10.068467 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:15
+2026-08-30 17:45:44 | INFO | TCN epoch 39 | train=10.878308 val=10.303976 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:15
+2026-08-30 17:45:44 | INFO | TCN epoch 40 | train=10.775471 val=10.417366 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:15
+2026-08-30 17:45:44 | INFO | TCN epoch 41 | train=10.605925 val=10.107800 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:14
+2026-08-30 17:45:44 | INFO | TCN epoch 42 | train=10.579502 val=10.570151 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:14
+2026-08-30 17:45:44 | INFO | TCN epoch 43 | train=10.670495 val=10.459347 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:14
+2026-08-30 17:45:45 | INFO | TCN epoch 44 | train=10.557584 val=10.278382 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:13
+2026-08-30 17:45:45 | INFO | TCN epoch 45 | train=10.361021 val=10.193284 | epoch=00:00:00 elapsed=00:00:11 ETA=00:00:13
+2026-08-30 17:45:45 | INFO | TCN epoch 46 | train=10.484658 val=10.798559 | epoch=00:00:00 elapsed=00:00:11 ETA=00:00:13
+2026-08-30 17:45:48 | INFO | No unused functions to remove
+2026-08-30 17:45:48 | INFO | Removed 7 unused nodes
+2026-08-30 17:45:48 | INFO | No unused functions to remove
+2026-08-30 17:45:48 | INFO | Skipping constant folding for node 'node_pad' because it is graph input to preserve graph signature
+2026-08-30 17:45:48 | INFO | Skipping constant folding for node 'node_conv1d_2' because it is graph input to preserve graph signature
+2026-08-30 17:45:48 | INFO | Skipping constant folding for node 'node_conv1d_11' because it is graph input to preserve graph signature
+2026-08-30 17:45:48 | INFO | The value 'start' is not 0.
+2026-08-30 17:45:48 | INFO | Removed 72 unused nodes
+2026-08-30 17:45:48 | INFO | Applied 17 of general pattern rewrite rules.
+2026-08-30 17:45:48 | INFO | No unused functions to remove
+2026-08-30 17:45:48 | INFO | Skipping constant folding for node 'node_conv1d' because it is graph input to preserve graph signature
+2026-08-30 17:45:48 | INFO | Skipping constant folding for node 'node_conv1d_2' because it is graph input to preserve graph signature
+2026-08-30 17:45:48 | INFO | Skipping constant folding for node 'node_conv1d_11' because it is graph input to preserve graph signature
+2026-08-30 17:45:48 | INFO | The value 'start' is not 0.
+2026-08-30 17:45:48 | INFO | Removed 7 unused nodes
+2026-08-30 17:45:48 | INFO | No unused functions to remove
+2026-08-30 17:45:48 | INFO | Replaced initializer 'threshold_cast_2' with existing initializer 'threshold_cast'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'threshold_cast_3' with existing initializer 'threshold_cast'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_11' with existing initializer 'val_3'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_14' with existing initializer 'val_6'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_16' with existing initializer 'val_8'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_19' with existing initializer 'val_3'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_22' with existing initializer 'val_6'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_24' with existing initializer 'val_8'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_27' with existing initializer 'val_3'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_30' with existing initializer 'val_6'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_32' with existing initializer 'val_8'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_35' with existing initializer 'val_3'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_38' with existing initializer 'val_6'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_40' with existing initializer 'val_8'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_43' with existing initializer 'val_3'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_46' with existing initializer 'val_6'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_48' with existing initializer 'val_8'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_51' with existing initializer 'val_3'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_54' with existing initializer 'val_6'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_56' with existing initializer 'val_8'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_59' with existing initializer 'val_3'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_62' with existing initializer 'val_6'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_64' with existing initializer 'val_8'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_67' with existing initializer 'val_3'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_70' with existing initializer 'val_6'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_72' with existing initializer 'val_8'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_75' with existing initializer 'val_3'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_78' with existing initializer 'val_6'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_80' with existing initializer 'val_8'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_111' with existing initializer 'val_3'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_114' with existing initializer 'val_6'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_116' with existing initializer 'val_8'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_118' with existing initializer 'val_3'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_121' with existing initializer 'val_6'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_123' with existing initializer 'val_8'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_128' with existing initializer 'val_97'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_130' with existing initializer 'val_97'
+2026-08-30 17:45:48 | INFO | Replaced initializer 'val_132' with existing initializer 'val_97'
+2026-08-30 17:45:48 | INFO | TCN training finished | elapsed=00:00:17
+2026-08-30 17:45:48 | INFO | TCN internal metrics | train RMSE=46.47116 validation RMSE=42.38141 test RMSE=27.89151
+2026-08-30 17:45:53 | INFO | TFT training started | epochs=100 batch=256 devices=0 precision=bf16-mixed
+2026-08-30 17:45:54 | INFO | Using bfloat16 Automatic Mixed Precision (AMP)
+2026-08-30 17:45:54 | INFO | GPU available: True (cuda), used: True
+2026-08-30 17:45:54 | INFO | TPU available: False, using: 0 TPU cores
+2026-08-30 17:45:54 | INFO | 💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+2026-08-30 17:45:54 | INFO | 💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+2026-08-30 17:45:54 | INFO | You are using a CUDA device ('NVIDIA A100-SXM4-80GB') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+2026-08-30 17:45:54 | INFO | LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+2026-08-30 17:46:01 | INFO | TFT epoch 1 | train=37.441307 val=29.214542 | epoch=00:00:04 elapsed=00:00:07 ETA=00:11:16
+2026-08-30 17:46:05 | INFO | TFT epoch 2 | train=54.082363 val=24.609083 | epoch=00:00:04 elapsed=00:00:11 ETA=00:09:10
+2026-08-30 17:46:10 | INFO | TFT epoch 3 | train=28.474791 val=20.457792 | epoch=00:00:04 elapsed=00:00:15 ETA=00:08:20
+2026-08-30 17:46:14 | INFO | TFT epoch 4 | train=22.904894 val=18.767754 | epoch=00:00:04 elapsed=00:00:20 ETA=00:07:53
+2026-08-30 17:46:18 | INFO | TFT epoch 5 | train=21.123150 val=21.332872 | epoch=00:00:04 elapsed=00:00:24 ETA=00:07:36
+2026-08-30 17:46:22 | INFO | TFT epoch 6 | train=19.612877 val=18.776356 | epoch=00:00:04 elapsed=00:00:28 ETA=00:07:22
+2026-08-30 17:46:27 | INFO | TFT epoch 7 | train=17.933027 val=20.818159 | epoch=00:00:04 elapsed=00:00:32 ETA=00:07:11
+2026-08-30 17:46:31 | INFO | TFT epoch 8 | train=17.366819 val=18.131369 | epoch=00:00:04 elapsed=00:00:37 ETA=00:07:02
+2026-08-30 17:46:35 | INFO | TFT epoch 9 | train=15.913184 val=19.606184 | epoch=00:00:04 elapsed=00:00:41 ETA=00:06:54
+2026-08-30 17:46:39 | INFO | TFT epoch 10 | train=15.605534 val=18.652618 | epoch=00:00:04 elapsed=00:00:45 ETA=00:06:47
+2026-08-30 17:46:44 | INFO | TFT epoch 11 | train=14.429905 val=18.257792 | epoch=00:00:04 elapsed=00:00:49 ETA=00:06:40
+2026-08-30 17:46:48 | INFO | TFT epoch 12 | train=13.669449 val=18.739128 | epoch=00:00:04 elapsed=00:00:54 ETA=00:06:34
+2026-08-30 17:46:52 | INFO | TFT epoch 13 | train=14.730884 val=18.146542 | epoch=00:00:04 elapsed=00:00:58 ETA=00:06:28
+2026-08-30 17:46:56 | INFO | TFT epoch 14 | train=12.887765 val=17.987967 | epoch=00:00:04 elapsed=00:01:02 ETA=00:06:23
+2026-08-30 17:47:01 | INFO | TFT epoch 15 | train=11.870343 val=20.570490 | epoch=00:00:04 elapsed=00:01:07 ETA=00:06:17
+2026-08-30 17:47:05 | INFO | TFT epoch 16 | train=12.489334 val=18.885098 | epoch=00:00:04 elapsed=00:01:11 ETA=00:06:11
+2026-08-30 17:47:09 | INFO | TFT epoch 17 | train=12.042533 val=20.651045 | epoch=00:00:04 elapsed=00:01:15 ETA=00:06:06
+2026-08-30 17:47:14 | INFO | TFT epoch 18 | train=10.815136 val=21.157261 | epoch=00:00:04 elapsed=00:01:19 ETA=00:06:01
+2026-08-30 17:47:18 | INFO | TFT epoch 19 | train=9.492051 val=20.180033 | epoch=00:00:04 elapsed=00:01:24 ETA=00:05:56
+2026-08-30 17:47:22 | INFO | TFT epoch 20 | train=8.802215 val=19.919348 | epoch=00:00:04 elapsed=00:01:28 ETA=00:05:52
+2026-08-30 17:47:26 | INFO | TFT epoch 21 | train=8.226376 val=21.842257 | epoch=00:00:04 elapsed=00:01:32 ETA=00:05:47
+2026-08-30 17:47:31 | INFO | TFT epoch 22 | train=7.664090 val=22.084919 | epoch=00:00:04 elapsed=00:01:36 ETA=00:05:42
+2026-08-30 17:47:35 | INFO | TFT epoch 23 | train=7.871051 val=21.521252 | epoch=00:00:04 elapsed=00:01:41 ETA=00:05:37
+2026-08-30 17:47:39 | INFO | TFT epoch 24 | train=8.456859 val=20.725994 | epoch=00:00:04 elapsed=00:01:45 ETA=00:05:32
+2026-08-30 17:47:43 | INFO | TFT epoch 25 | train=6.896485 val=19.280327 | epoch=00:00:04 elapsed=00:01:49 ETA=00:05:28
+2026-08-30 17:47:48 | INFO | TFT epoch 26 | train=7.009700 val=20.131613 | epoch=00:00:04 elapsed=00:01:54 ETA=00:05:24
+2026-08-30 17:47:52 | INFO | TFT epoch 27 | train=7.222082 val=20.558964 | epoch=00:00:04 elapsed=00:01:58 ETA=00:05:19
+2026-08-30 17:47:56 | INFO | TFT epoch 28 | train=6.991655 val=21.545029 | epoch=00:00:04 elapsed=00:02:02 ETA=00:05:14
+2026-08-30 17:48:01 | INFO | TFT epoch 29 | train=6.254464 val=21.466774 | epoch=00:00:04 elapsed=00:02:07 ETA=00:05:10
+2026-08-30 17:48:05 | INFO | TFT epoch 30 | train=6.118872 val=18.916008 | epoch=00:00:04 elapsed=00:02:11 ETA=00:05:05
+2026-08-30 17:48:09 | INFO | TFT epoch 31 | train=5.905737 val=20.980145 | epoch=00:00:04 elapsed=00:02:15 ETA=00:05:01
+2026-08-30 17:48:13 | INFO | TFT epoch 32 | train=6.075595 val=19.809958 | epoch=00:00:04 elapsed=00:02:19 ETA=00:04:56
+2026-08-30 17:48:18 | INFO | TFT epoch 33 | train=6.908340 val=21.477909 | epoch=00:00:04 elapsed=00:02:24 ETA=00:04:52
+2026-08-30 17:48:22 | INFO | TFT epoch 34 | train=5.952662 val=20.454714 | epoch=00:00:04 elapsed=00:02:28 ETA=00:04:47
+2026-08-30 17:48:26 | INFO | TFT epoch 35 | train=5.429913 val=21.328669 | epoch=00:00:04 elapsed=00:02:32 ETA=00:04:42
+2026-08-30 17:48:30 | INFO | TFT epoch 36 | train=5.024581 val=22.259796 | epoch=00:00:04 elapsed=00:02:36 ETA=00:04:38
+2026-08-30 17:48:35 | INFO | TFT epoch 37 | train=5.179878 val=19.450512 | epoch=00:00:04 elapsed=00:02:41 ETA=00:04:33
+2026-08-30 17:48:39 | INFO | TFT epoch 38 | train=4.826405 val=20.825132 | epoch=00:00:04 elapsed=00:02:45 ETA=00:04:29
+2026-08-30 17:48:43 | INFO | TFT epoch 39 | train=6.089736 val=18.858240 | epoch=00:00:04 elapsed=00:02:49 ETA=00:04:24
+2026-08-30 17:48:47 | INFO | TFT epoch 40 | train=5.371859 val=22.425211 | epoch=00:00:04 elapsed=00:02:53 ETA=00:04:20
+2026-08-30 17:48:52 | INFO | TFT epoch 41 | train=5.782567 val=21.679573 | epoch=00:00:04 elapsed=00:02:57 ETA=00:04:15
+2026-08-30 17:48:56 | INFO | TFT epoch 42 | train=5.729713 val=20.164736 | epoch=00:00:04 elapsed=00:03:02 ETA=00:04:11
+2026-08-30 17:49:00 | INFO | TFT epoch 43 | train=5.440448 val=19.911190 | epoch=00:00:04 elapsed=00:03:06 ETA=00:04:07
+2026-08-30 17:49:04 | INFO | TFT epoch 44 | train=4.787853 val=20.869051 | epoch=00:00:04 elapsed=00:03:10 ETA=00:04:02
+2026-08-30 17:49:09 | INFO | TFT epoch 45 | train=4.827494 val=21.302700 | epoch=00:00:04 elapsed=00:03:15 ETA=00:03:58
+2026-08-30 17:49:13 | INFO | TFT epoch 46 | train=4.683617 val=20.820166 | epoch=00:00:04 elapsed=00:03:19 ETA=00:03:53
+2026-08-30 17:49:17 | INFO | TFT epoch 47 | train=4.599827 val=23.133957 | epoch=00:00:04 elapsed=00:03:23 ETA=00:03:49
+2026-08-30 17:49:22 | INFO | TFT epoch 48 | train=4.252968 val=18.573753 | epoch=00:00:04 elapsed=00:03:28 ETA=00:03:45
+2026-08-30 17:49:26 | INFO | TFT epoch 49 | train=5.298728 val=21.672544 | epoch=00:00:04 elapsed=00:03:32 ETA=00:03:40
+2026-08-30 17:49:30 | INFO | TFT epoch 50 | train=5.244857 val=21.812868 | epoch=00:00:04 elapsed=00:03:36 ETA=00:03:36
+2026-08-30 17:49:35 | INFO | TFT epoch 51 | train=4.180563 val=20.395098 | epoch=00:00:04 elapsed=00:03:40 ETA=00:03:32
+2026-08-30 17:49:39 | INFO | TFT epoch 52 | train=3.771275 val=20.087255 | epoch=00:00:04 elapsed=00:03:45 ETA=00:03:27
+2026-08-30 17:49:43 | INFO | TFT epoch 53 | train=3.722263 val=21.656273 | epoch=00:00:04 elapsed=00:03:49 ETA=00:03:23
+2026-08-30 17:49:47 | INFO | TFT epoch 54 | train=3.955196 val=20.691042 | epoch=00:00:04 elapsed=00:03:53 ETA=00:03:19
+2026-08-30 17:49:52 | INFO | TFT epoch 55 | train=4.435923 val=21.873466 | epoch=00:00:04 elapsed=00:03:57 ETA=00:03:14
+2026-08-30 17:49:56 | INFO | TFT epoch 56 | train=3.902664 val=20.734488 | epoch=00:00:04 elapsed=00:04:02 ETA=00:03:10
+2026-08-30 17:50:00 | INFO | TFT epoch 57 | train=3.383766 val=18.902052 | epoch=00:00:04 elapsed=00:04:06 ETA=00:03:05
+2026-08-30 17:50:04 | INFO | TFT epoch 58 | train=3.409696 val=20.403625 | epoch=00:00:04 elapsed=00:04:10 ETA=00:03:01
+2026-08-30 17:50:09 | INFO | TFT epoch 59 | train=3.387494 val=19.051476 | epoch=00:00:04 elapsed=00:04:14 ETA=00:02:57
+2026-08-30 17:50:13 | INFO | TFT epoch 60 | train=3.384125 val=21.076525 | epoch=00:00:04 elapsed=00:04:19 ETA=00:02:52
+2026-08-30 17:50:17 | INFO | TFT epoch 61 | train=3.397335 val=20.488352 | epoch=00:00:04 elapsed=00:04:23 ETA=00:02:48
+2026-08-30 17:50:21 | INFO | TFT epoch 62 | train=3.340942 val=22.030830 | epoch=00:00:04 elapsed=00:04:27 ETA=00:02:44
+2026-08-30 17:50:26 | INFO | TFT epoch 63 | train=3.477735 val=21.390863 | epoch=00:00:04 elapsed=00:04:31 ETA=00:02:39
+2026-08-30 17:50:30 | INFO | TFT epoch 64 | train=3.038166 val=18.636217 | epoch=00:00:04 elapsed=00:04:36 ETA=00:02:35
+2026-08-30 17:50:32 | INFO | TFT ONNX exported to /home/ud202670025/CP-202611-upgraded-deep-learning/cp-202611/artifacts/forecast_benchmark/slurm_198883/seed44/models/tft.onnx
+2026-08-30 17:50:32 | INFO | TFT training finished | elapsed=00:04:39
+2026-08-30 17:50:32 | INFO | TFT internal metrics | best validation loss=17.987967 epochs=64
+2026-08-30 17:50:33 | INFO | Persistence held-out test evaluation started
+2026-08-30 17:50:33 | INFO | Persistence test windows 1/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 2/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 3/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 4/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 5/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 6/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 7/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 8/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 9/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 10/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 11/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 12/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test windows 13/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | Persistence test finished | windows=13 RMSE=56.10338 MAE=34.42008 sMAPE=89.42% coverage=75.80% elapsed=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive held-out test evaluation started
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 1/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 2/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 3/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 4/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 5/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 6/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 7/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 8/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 9/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 10/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 11/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 12/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test windows 13/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | SeasonalNaive test finished | windows=13 RMSE=42.90870 MAE=29.28986 sMAPE=67.02% coverage=62.18% elapsed=00:00:00
+2026-08-30 17:50:33 | INFO | XGBoost held-out test evaluation started
+2026-08-30 17:50:33 | INFO | XGBoost test windows 1/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | XGBoost test windows 2/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | XGBoost test windows 3/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | XGBoost test windows 4/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | XGBoost test windows 5/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | XGBoost test windows 6/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | XGBoost test windows 7/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | XGBoost test windows 8/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | XGBoost test windows 9/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:33 | INFO | XGBoost test windows 10/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | XGBoost test windows 11/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | XGBoost test windows 12/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | XGBoost test windows 13/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | XGBoost test finished | windows=13 RMSE=22.89278 MAE=15.67517 sMAPE=104.78% coverage=91.35% elapsed=00:00:01
+2026-08-30 17:50:34 | INFO | TCN held-out test evaluation started
+2026-08-30 17:50:34 | INFO | TCN test windows 1/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 2/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 3/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 4/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 5/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 6/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 7/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 8/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 9/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 10/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 11/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 12/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:34 | INFO | TCN test windows 13/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:35 | INFO | TCN test finished | windows=13 RMSE=25.58395 MAE=15.64597 sMAPE=140.60% coverage=83.01% elapsed=00:00:01
+2026-08-30 17:50:35 | INFO | TFT held-out test evaluation started
+2026-08-30 17:50:35 | INFO | TFT test windows 1/13 | elapsed=00:00:00 ETA=00:00:03
+2026-08-30 17:50:35 | INFO | TFT test windows 2/13 | elapsed=00:00:00 ETA=00:00:02
+2026-08-30 17:50:35 | INFO | TFT test windows 3/13 | elapsed=00:00:01 ETA=00:00:02
+2026-08-30 17:50:35 | INFO | TFT test windows 4/13 | elapsed=00:00:01 ETA=00:00:02
+2026-08-30 17:50:36 | INFO | TFT test windows 5/13 | elapsed=00:00:01 ETA=00:00:01
+2026-08-30 17:50:36 | INFO | TFT test windows 6/13 | elapsed=00:00:01 ETA=00:00:01
+2026-08-30 17:50:36 | INFO | TFT test windows 7/13 | elapsed=00:00:01 ETA=00:00:01
+2026-08-30 17:50:36 | INFO | TFT test windows 8/13 | elapsed=00:00:01 ETA=00:00:01
+2026-08-30 17:50:36 | INFO | TFT test windows 9/13 | elapsed=00:00:01 ETA=00:00:01
+2026-08-30 17:50:36 | INFO | TFT test windows 10/13 | elapsed=00:00:01 ETA=00:00:00
+2026-08-30 17:50:36 | INFO | TFT test windows 11/13 | elapsed=00:00:01 ETA=00:00:00
+2026-08-30 17:50:36 | INFO | TFT test windows 12/13 | elapsed=00:00:02 ETA=00:00:00
+2026-08-30 17:50:36 | INFO | TFT test windows 13/13 | elapsed=00:00:02 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | TFT test finished | windows=13 RMSE=137.71436 MAE=134.94700 sMAPE=158.42% coverage=0.16% elapsed=00:00:02
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble held-out test evaluation started
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 1/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 2/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 3/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 4/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 5/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 6/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 7/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 8/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 9/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 10/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 11/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 12/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test windows 13/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:50:37 | INFO | XGB+TCN Ensemble test finished | windows=13 RMSE=21.80055 MAE=14.62743 sMAPE=131.73% coverage=89.42% elapsed=00:00:01
+2026-08-30 17:50:40 | INFO | Experiment finished | total elapsed=00:05:24 | output=/home/ud202670025/CP-202611-upgraded-deep-learning/cp-202611/artifacts/forecast_benchmark/slurm_198883/seed44

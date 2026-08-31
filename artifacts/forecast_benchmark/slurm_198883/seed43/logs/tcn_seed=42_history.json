@@ -1,0 +1,146 @@
+[
+  {
+    "epoch": 1.0,
+    "train_loss": 73.55148196702137,
+    "validation_loss": 37.00101089477539,
+    "epoch_seconds": 2.997158270329237,
+    "elapsed_seconds": 2.9971585627645254,
+    "eta_seconds": 296.718697713688,
+    "learning_rate": 0.001
+  },
+  {
+    "epoch": 2.0,
+    "train_loss": 56.77995815905896,
+    "validation_loss": 58.33127212524414,
+    "epoch_seconds": 0.1656336560845375,
+    "elapsed_seconds": 3.163150191307068,
+    "eta_seconds": 154.99435937404633,
+    "learning_rate": 0.001
+  },
+  {
+    "epoch": 3.0,
+    "train_loss": 43.01641452333598,
+    "validation_loss": 20.939395904541016,
+    "epoch_seconds": 0.16723504848778248,
+    "elapsed_seconds": 3.3306735046207905,
+    "eta_seconds": 107.69177664940555,
+    "learning_rate": 0.001
+  },
+  {
+    "epoch": 4.0,
+    "train_loss": 26.466976129260733,
+    "validation_loss": 18.850605010986328,
+    "epoch_seconds": 0.16253733448684216,
+    "elapsed_seconds": 3.493517631664872,
+    "eta_seconds": 83.84442315995693,
+    "learning_rate": 0.001
+  },
+  {
+    "epoch": 5.0,
+    "train_loss": 25.151748010174934,
+    "validation_loss": 19.641267776489258,
+    "epoch_seconds": 0.1602049134671688,
+    "elapsed_seconds": 3.6540080551058054,
+    "eta_seconds": 69.4261530470103,
+    "learning_rate": 0.001
+  },
+  {
+    "epoch": 6.0,
+    "train_loss": 24.286395638515575,
+    "validation_loss": 20.54568099975586,
+    "epoch_seconds": 0.1628072503954172,
+    "elapsed_seconds": 3.81715115532279,
+    "eta_seconds": 59.802034766723715,
+    "learning_rate": 0.001
+  },
+  {
+    "epoch": 7.0,
+    "train_loss": 24.31180486574278,
+    "validation_loss": 19.83775520324707,
+    "epoch_seconds": 0.16249828599393368,
+    "elapsed_seconds": 3.979957465082407,
+    "eta_seconds": 52.87657775038055,
+    "learning_rate": 0.001
+  },
+  {
+    "epoch": 8.0,
+    "train_loss": 24.281970817541577,
+    "validation_loss": 21.276084899902344,
+    "epoch_seconds": 0.1621004417538643,
+    "elapsed_seconds": 4.142217002809048,
+    "eta_seconds": 47.63549553230405,
+    "learning_rate": 0.001
+  },
+  {
+    "epoch": 9.0,
+    "train_loss": 24.168402798587405,
+    "validation_loss": 19.469600677490234,
+    "epoch_seconds": 0.16178549453616142,
+    "elapsed_seconds": 4.304163459688425,
+    "eta_seconds": 43.51987498129408,
+    "learning_rate": 0.0005
+  },
+  {
+    "epoch": 10.0,
+    "train_loss": 23.886998712403773,
+    "validation_loss": 20.545194625854492,
+    "epoch_seconds": 0.1628058273345232,
+    "elapsed_seconds": 4.467123918235302,
+    "eta_seconds": 40.20411526411772,
+    "learning_rate": 0.0005
+  },
+  {
+    "epoch": 11.0,
+    "train_loss": 23.83581020865023,
+    "validation_loss": 19.703920364379883,
+    "epoch_seconds": 0.15804263204336166,
+    "elapsed_seconds": 4.625350708141923,
+    "eta_seconds": 37.423292093148284,
+    "learning_rate": 0.0005
+  },
+  {
+    "epoch": 12.0,
+    "train_loss": 23.707977555906126,
+    "validation_loss": 19.845748901367188,
+    "epoch_seconds": 0.16809604316949844,
+    "elapsed_seconds": 4.793616821989417,
+    "eta_seconds": 35.15319002792239,
+    "learning_rate": 0.0005
+  },
+  {
+    "epoch": 13.0,
+    "train_loss": 23.628827924299053,
+    "validation_loss": 20.033750534057617,
+    "epoch_seconds": 0.16604513674974442,
+    "elapsed_seconds": 4.959928380325437,
+    "eta_seconds": 33.19336685294715,
+    "learning_rate": 0.0005
+  },
+  {
+    "epoch": 14.0,
+    "train_loss": 23.57072839192658,
+    "validation_loss": 20.112154006958008,
+    "epoch_seconds": 0.16130245104432106,
+    "elapsed_seconds": 5.1214858796447515,
+    "eta_seconds": 31.46055611781776,
+    "learning_rate": 0.00025
+  },
+  {
+    "epoch": 15.0,
+    "train_loss": 23.468361903572287,
+    "validation_loss": 19.275503158569336,
+    "epoch_seconds": 0.15969220362603664,
+    "elapsed_seconds": 5.281432187184691,
+    "eta_seconds": 29.928115727379918,
+    "learning_rate": 0.00025
+  },
+  {
+    "epoch": 16.0,
+    "train_loss": 23.542158404718432,
+    "validation_loss": 19.283275604248047,
+    "epoch_seconds": 0.16478889994323254,
+    "elapsed_seconds": 5.446477169170976,
+    "eta_seconds": 28.594005138147622,
+    "learning_rate": 0.00025
+  }
+]

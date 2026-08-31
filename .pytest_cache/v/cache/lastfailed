@@ -1,0 +1,8 @@
+{
+  "tests/test_forecast.py::TestLoadForecasterTFTPredict::test_dataset_treats_temp_as_known_reals": true,
+  "tests/test_forecast.py::TestLoadForecasterTFTPredict::test_predict_decoder_temp_zero_when_no_future_temp": true,
+  "tests/test_forecast.py::TestLoadForecasterTFTPredict::test_predict_fills_decoder_temp_with_future_temp": true,
+  "tests/test_forecast_benchmark.py": true,
+  "tests/test_forecast_tcn.py": true,
+  "tests/test_forecast_xgboost.py": true
+}

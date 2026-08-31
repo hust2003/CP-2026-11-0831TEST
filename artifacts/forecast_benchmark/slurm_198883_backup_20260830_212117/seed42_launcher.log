@@ -1,0 +1,414 @@
+===== Runtime GPU check =====
+CUDA available: True
+GPU count: 1
+GPU 0: NVIDIA A100-SXM4-80GB
+
+===== Forecast benchmark =====
+2026-08-30 17:34:47 | INFO | Experiment started: /home/ud202670025/CP-202611-upgraded-deep-learning/cp-202611/artifacts/forecast_benchmark/slurm_198883/seed42
+2026-08-30 17:34:47 | INFO | Arguments: {"cpu_threads": 16, "data": "tests/fixtures/trnsys_beijing_office.json", "data_mode": "circular_longest", "device": "cuda", "full_year": false, "gpu_id": 0, "log_level": "INFO", "models": "persistence,seasonal,xgboost,tcn,tft", "num_workers": 4, "output_dir": "/home/ud202670025/CP-202611-upgraded-deep-learning/cp-202611/artifacts/forecast_benchmark/slurm_198883/seed42", "precision": "bf16-mixed", "seed": 42, "stride": 48, "tcn_batch_size": 256, "tcn_epochs": 100, "tft_batch_size": 256, "tft_devices": "0", "tft_epochs": 100, "weather_mode": "oracle", "xgb_estimators": 250, "xgb_horizon_jobs": 8}
+2026-08-30 17:34:48 | INFO | Data ready | mode=circular_longest selected=4200h train=2940h validation=630h test=630h | elapsed=00:00:01
+2026-08-30 17:34:48 | INFO | XGBoost training started | estimators=250 CPU threads=16 horizon jobs=8
+2026-08-30 17:34:52 | INFO | XGBoost horizons 1/48 (last h=7) | elapsed=00:00:02 ETA=00:01:11
+2026-08-30 17:34:52 | INFO | XGBoost horizons 2/48 (last h=8) | elapsed=00:00:02 ETA=00:00:38
+2026-08-30 17:34:52 | INFO | XGBoost horizons 3/48 (last h=4) | elapsed=00:00:02 ETA=00:00:25
+2026-08-30 17:34:52 | INFO | XGBoost horizons 4/48 (last h=5) | elapsed=00:00:02 ETA=00:00:19
+2026-08-30 17:34:52 | INFO | XGBoost horizons 5/48 (last h=2) | elapsed=00:00:02 ETA=00:00:15
+2026-08-30 17:34:52 | INFO | XGBoost horizons 6/48 (last h=1) | elapsed=00:00:02 ETA=00:00:12
+2026-08-30 17:34:52 | INFO | XGBoost horizons 7/48 (last h=3) | elapsed=00:00:02 ETA=00:00:11
+2026-08-30 17:34:52 | INFO | XGBoost horizons 8/48 (last h=6) | elapsed=00:00:02 ETA=00:00:09
+2026-08-30 17:34:54 | INFO | XGBoost horizons 9/48 (last h=10) | elapsed=00:00:03 ETA=00:00:13
+2026-08-30 17:34:54 | INFO | XGBoost horizons 10/48 (last h=9) | elapsed=00:00:03 ETA=00:00:12
+2026-08-30 17:34:54 | INFO | XGBoost horizons 11/48 (last h=14) | elapsed=00:00:03 ETA=00:00:10
+2026-08-30 17:34:54 | INFO | XGBoost horizons 12/48 (last h=13) | elapsed=00:00:03 ETA=00:00:10
+2026-08-30 17:34:54 | INFO | XGBoost horizons 13/48 (last h=12) | elapsed=00:00:03 ETA=00:00:09
+2026-08-30 17:34:54 | INFO | XGBoost horizons 14/48 (last h=16) | elapsed=00:00:03 ETA=00:00:08
+2026-08-30 17:34:54 | INFO | XGBoost horizons 15/48 (last h=15) | elapsed=00:00:03 ETA=00:00:07
+2026-08-30 17:34:54 | INFO | XGBoost horizons 16/48 (last h=11) | elapsed=00:00:03 ETA=00:00:07
+2026-08-30 17:34:55 | INFO | XGBoost horizons 17/48 (last h=19) | elapsed=00:00:04 ETA=00:00:08
+2026-08-30 17:34:55 | INFO | XGBoost horizons 18/48 (last h=18) | elapsed=00:00:05 ETA=00:00:08
+2026-08-30 17:34:55 | INFO | XGBoost horizons 19/48 (last h=20) | elapsed=00:00:05 ETA=00:00:07
+2026-08-30 17:34:55 | INFO | XGBoost horizons 20/48 (last h=21) | elapsed=00:00:05 ETA=00:00:07
+2026-08-30 17:34:55 | INFO | XGBoost horizons 21/48 (last h=22) | elapsed=00:00:05 ETA=00:00:06
+2026-08-30 17:34:55 | INFO | XGBoost horizons 22/48 (last h=17) | elapsed=00:00:05 ETA=00:00:06
+2026-08-30 17:34:56 | INFO | XGBoost horizons 23/48 (last h=23) | elapsed=00:00:05 ETA=00:00:05
+2026-08-30 17:34:56 | INFO | XGBoost horizons 24/48 (last h=24) | elapsed=00:00:05 ETA=00:00:05
+2026-08-30 17:34:57 | INFO | XGBoost horizons 25/48 (last h=25) | elapsed=00:00:06 ETA=00:00:05
+2026-08-30 17:34:57 | INFO | XGBoost horizons 26/48 (last h=28) | elapsed=00:00:06 ETA=00:00:05
+2026-08-30 17:34:57 | INFO | XGBoost horizons 27/48 (last h=26) | elapsed=00:00:06 ETA=00:00:05
+2026-08-30 17:34:57 | INFO | XGBoost horizons 28/48 (last h=27) | elapsed=00:00:06 ETA=00:00:04
+2026-08-30 17:34:57 | INFO | XGBoost horizons 29/48 (last h=29) | elapsed=00:00:06 ETA=00:00:04
+2026-08-30 17:34:57 | INFO | XGBoost horizons 30/48 (last h=30) | elapsed=00:00:06 ETA=00:00:04
+2026-08-30 17:34:57 | INFO | XGBoost horizons 31/48 (last h=31) | elapsed=00:00:06 ETA=00:00:04
+2026-08-30 17:34:57 | INFO | XGBoost horizons 32/48 (last h=32) | elapsed=00:00:07 ETA=00:00:03
+2026-08-30 17:34:58 | INFO | XGBoost horizons 33/48 (last h=33) | elapsed=00:00:08 ETA=00:00:03
+2026-08-30 17:34:58 | INFO | XGBoost horizons 34/48 (last h=34) | elapsed=00:00:08 ETA=00:00:03
+2026-08-30 17:34:58 | INFO | XGBoost horizons 35/48 (last h=35) | elapsed=00:00:08 ETA=00:00:03
+2026-08-30 17:34:58 | INFO | XGBoost horizons 36/48 (last h=36) | elapsed=00:00:08 ETA=00:00:03
+2026-08-30 17:34:59 | INFO | XGBoost horizons 37/48 (last h=37) | elapsed=00:00:08 ETA=00:00:02
+2026-08-30 17:34:59 | INFO | XGBoost horizons 38/48 (last h=39) | elapsed=00:00:08 ETA=00:00:02
+2026-08-30 17:34:59 | INFO | XGBoost horizons 39/48 (last h=38) | elapsed=00:00:08 ETA=00:00:02
+2026-08-30 17:34:59 | INFO | XGBoost horizons 40/48 (last h=40) | elapsed=00:00:08 ETA=00:00:02
+2026-08-30 17:35:00 | INFO | XGBoost horizons 41/48 (last h=41) | elapsed=00:00:09 ETA=00:00:02
+2026-08-30 17:35:00 | INFO | XGBoost horizons 42/48 (last h=42) | elapsed=00:00:09 ETA=00:00:01
+2026-08-30 17:35:00 | INFO | XGBoost horizons 43/48 (last h=43) | elapsed=00:00:09 ETA=00:00:01
+2026-08-30 17:35:00 | INFO | XGBoost horizons 44/48 (last h=45) | elapsed=00:00:09 ETA=00:00:01
+2026-08-30 17:35:00 | INFO | XGBoost horizons 45/48 (last h=44) | elapsed=00:00:09 ETA=00:00:01
+2026-08-30 17:35:00 | INFO | XGBoost horizons 46/48 (last h=46) | elapsed=00:00:09 ETA=00:00:00
+2026-08-30 17:35:00 | INFO | XGBoost horizons 47/48 (last h=47) | elapsed=00:00:10 ETA=00:00:00
+2026-08-30 17:35:00 | INFO | XGBoost horizons 48/48 (last h=48) | elapsed=00:00:10 ETA=00:00:00
+2026-08-30 17:35:02 | INFO | XGBoost training finished | elapsed=00:00:12
+2026-08-30 17:35:02 | INFO | XGBoost internal metrics | train RMSE=8.44213 calibration RMSE=35.86276 test RMSE=24.77439
+2026-08-30 17:35:02 | INFO | TCN training started | epochs=100 batch=256 device=cuda:0
+2026-08-30 17:35:09 | INFO | TCN epoch 1 | train=73.551482 val=37.001011 | epoch=00:00:04 elapsed=00:00:04 ETA=00:06:05
+2026-08-30 17:35:09 | INFO | TCN epoch 2 | train=56.779958 val=58.331272 | epoch=00:00:00 elapsed=00:00:04 ETA=00:03:09
+2026-08-30 17:35:09 | INFO | TCN epoch 3 | train=43.016415 val=20.939396 | epoch=00:00:00 elapsed=00:00:04 ETA=00:02:10
+2026-08-30 17:35:10 | INFO | TCN epoch 4 | train=26.466976 val=18.850605 | epoch=00:00:00 elapsed=00:00:04 ETA=00:01:40
+2026-08-30 17:35:10 | INFO | TCN epoch 5 | train=25.151748 val=19.641268 | epoch=00:00:00 elapsed=00:00:04 ETA=00:01:22
+2026-08-30 17:35:10 | INFO | TCN epoch 6 | train=24.286396 val=20.545681 | epoch=00:00:00 elapsed=00:00:04 ETA=00:01:10
+2026-08-30 17:35:10 | INFO | TCN epoch 7 | train=24.311805 val=19.837755 | epoch=00:00:00 elapsed=00:00:05 ETA=00:01:02
+2026-08-30 17:35:10 | INFO | TCN epoch 8 | train=24.281971 val=21.276085 | epoch=00:00:00 elapsed=00:00:05 ETA=00:00:55
+2026-08-30 17:35:10 | INFO | TCN epoch 9 | train=24.168403 val=19.469601 | epoch=00:00:00 elapsed=00:00:05 ETA=00:00:50
+2026-08-30 17:35:11 | INFO | TCN epoch 10 | train=23.919230 val=19.450600 | epoch=00:00:00 elapsed=00:00:05 ETA=00:00:46
+2026-08-30 17:35:11 | INFO | TCN epoch 11 | train=23.816284 val=20.256790 | epoch=00:00:00 elapsed=00:00:05 ETA=00:00:43
+2026-08-30 17:35:11 | INFO | TCN epoch 12 | train=23.634625 val=19.395416 | epoch=00:00:00 elapsed=00:00:05 ETA=00:00:40
+2026-08-30 17:35:11 | INFO | TCN epoch 13 | train=23.439299 val=19.787756 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:38
+2026-08-30 17:35:11 | INFO | TCN epoch 14 | train=23.250690 val=20.072956 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:36
+2026-08-30 17:35:11 | INFO | TCN epoch 15 | train=23.087547 val=18.662477 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:34
+2026-08-30 17:35:12 | INFO | TCN epoch 16 | train=22.883612 val=18.249264 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:32
+2026-08-30 17:35:12 | INFO | TCN epoch 17 | train=22.889437 val=18.574402 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:31
+2026-08-30 17:35:12 | INFO | TCN epoch 18 | train=22.227312 val=17.614862 | epoch=00:00:00 elapsed=00:00:06 ETA=00:00:29
+2026-08-30 17:35:12 | INFO | TCN epoch 19 | train=21.826541 val=17.941530 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:28
+2026-08-30 17:35:12 | INFO | TCN epoch 20 | train=21.702882 val=16.561022 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:27
+2026-08-30 17:35:12 | INFO | TCN epoch 21 | train=20.823077 val=16.163572 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:26
+2026-08-30 17:35:13 | INFO | TCN epoch 22 | train=20.133041 val=16.164850 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:25
+2026-08-30 17:35:13 | INFO | TCN epoch 23 | train=19.507441 val=14.647644 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:24
+2026-08-30 17:35:13 | INFO | TCN epoch 24 | train=18.529243 val=13.807747 | epoch=00:00:00 elapsed=00:00:07 ETA=00:00:24
+2026-08-30 17:35:13 | INFO | TCN epoch 25 | train=17.435649 val=12.644718 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:23
+2026-08-30 17:35:13 | INFO | TCN epoch 26 | train=15.927496 val=11.573030 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:22
+2026-08-30 17:35:13 | INFO | TCN epoch 27 | train=14.584419 val=10.823863 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:21
+2026-08-30 17:35:14 | INFO | TCN epoch 28 | train=13.861792 val=10.572644 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:21
+2026-08-30 17:35:14 | INFO | TCN epoch 29 | train=13.440955 val=9.944850 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:20
+2026-08-30 17:35:14 | INFO | TCN epoch 30 | train=13.079542 val=10.356265 | epoch=00:00:00 elapsed=00:00:08 ETA=00:00:20
+2026-08-30 17:35:14 | INFO | TCN epoch 31 | train=12.342891 val=9.884106 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:19
+2026-08-30 17:35:14 | INFO | TCN epoch 32 | train=11.830116 val=9.824900 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:19
+2026-08-30 17:35:14 | INFO | TCN epoch 33 | train=11.442196 val=9.989861 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:18
+2026-08-30 17:35:15 | INFO | TCN epoch 34 | train=11.253482 val=9.824628 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:18
+2026-08-30 17:35:15 | INFO | TCN epoch 35 | train=11.010659 val=10.313566 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:17
+2026-08-30 17:35:15 | INFO | TCN epoch 36 | train=10.983642 val=10.023207 | epoch=00:00:00 elapsed=00:00:09 ETA=00:00:17
+2026-08-30 17:35:15 | INFO | TCN epoch 37 | train=11.881690 val=10.279801 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:16
+2026-08-30 17:35:15 | INFO | TCN epoch 38 | train=10.904811 val=10.412136 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:16
+2026-08-30 17:35:15 | INFO | TCN epoch 39 | train=10.782775 val=10.369270 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:15
+2026-08-30 17:35:16 | INFO | TCN epoch 40 | train=11.089646 val=9.985206 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:15
+2026-08-30 17:35:16 | INFO | TCN epoch 41 | train=10.912209 val=10.150860 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:15
+2026-08-30 17:35:16 | INFO | TCN epoch 42 | train=10.848853 val=10.202356 | epoch=00:00:00 elapsed=00:00:10 ETA=00:00:14
+2026-08-30 17:35:16 | INFO | TCN epoch 43 | train=10.612285 val=10.295155 | epoch=00:00:00 elapsed=00:00:11 ETA=00:00:14
+2026-08-30 17:35:16 | INFO | TCN epoch 44 | train=10.463297 val=10.202507 | epoch=00:00:00 elapsed=00:00:11 ETA=00:00:14
+2026-08-30 17:35:16 | INFO | TCN epoch 45 | train=10.519630 val=10.371053 | epoch=00:00:00 elapsed=00:00:11 ETA=00:00:13
+2026-08-30 17:35:16 | INFO | TCN epoch 46 | train=10.482320 val=10.233008 | epoch=00:00:00 elapsed=00:00:11 ETA=00:00:13
+/home/ud202670025/CP-202611-upgraded-deep-learning/cp-202611/thermanexus/control/forecast_tcn.py:685: UserWarning: # 'dynamic_axes' is not recommended when dynamo=True, and may lead to 'torch._dynamo.exc.UserError: Constraints violated.' Supply the 'dynamic_shapes' argument instead if export is unsuccessful.
+  torch_module.onnx.export(
+[torch.onnx] Obtain model graph for `TCNQuantileModel([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `TCNQuantileModel([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decomposition...
+/usr/lib/python3.12/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+[torch.onnx] Run decomposition... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+/usr/local/lib/python3.12/dist-packages/torch/onnx/_internal/exporter/_onnx_program.py:460: UserWarning: # The axis name: batch will not be used, since it shares the same shape constraints with another axis: batch.
+  rename_mapping = _dynamic_shapes.create_rename_mapping(
+[1;31m2026-08-30 17:35:20.490334651 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51355, index: 1, mask: {2, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.490349781 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51357, index: 3, mask: {4, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.490432396 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51358, index: 4, mask: {5, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.490338108 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51356, index: 2, mask: {3, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.490356154 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51354, index: 0, mask: {1, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.523743825 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51375, index: 21, mask: {22, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.523777252 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51377, index: 23, mask: {24, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.523744717 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51376, index: 22, mask: {23, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.531715113 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51379, index: 25, mask: {26, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.531750744 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51378, index: 24, mask: {25, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.531802196 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51382, index: 28, mask: {29, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+2026-08-30 17:35:20 | INFO | TCN training finished | elapsed=00:00:18
+2026-08-30 17:35:20 | INFO | TCN internal metrics | train RMSE=44.72496 validation RMSE=42.22370 test RMSE=30.12537
+[1;31m2026-08-30 17:35:20.533877837 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51395, index: 41, mask: {42, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.533920632 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51402, index: 48, mask: {49, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.534006955 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51384, index: 30, mask: {31, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.534326594 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51385, index: 31, mask: {32, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.534760040 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51399, index: 45, mask: {46, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.533890462 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51396, index: 42, mask: {43, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.533934971 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51405, index: 51, mask: {52, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.539703203 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51411, index: 57, mask: {58, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.539831248 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51403, index: 49, mask: {50, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.535756723 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51383, index: 29, mask: {30, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.533883628 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51380, index: 26, mask: {27, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.535728477 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51406, index: 52, mask: {53, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.533981153 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51381, index: 27, mask: {28, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.551780940 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51394, index: 40, mask: {41, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.551795519 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51404, index: 50, mask: {51, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.543708300 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51401, index: 47, mask: {48, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.535792865 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51400, index: 46, mask: {47, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.571558921 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51392, index: 38, mask: {39, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.578270971 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51409, index: 55, mask: {56, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.578360129 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51386, index: 32, mask: {33, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.583723101 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51407, index: 53, mask: {54, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.583806258 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51387, index: 33, mask: {34, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.591700962 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51388, index: 34, mask: {35, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.571473090 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51398, index: 44, mask: {45, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.583707190 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51408, index: 54, mask: {55, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.571472118 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51413, index: 59, mask: {60, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.571526396 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51415, index: 61, mask: {62, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.577025962 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51389, index: 35, mask: {36, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.571502439 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51414, index: 60, mask: {61, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.571515475 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51390, index: 36, mask: {37, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.594992532 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51397, index: 43, mask: {44, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.603718568 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51393, index: 39, mask: {40, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.578346482 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51412, index: 58, mask: {59, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.571546877 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51416, index: 62, mask: {63, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.595036931 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51410, index: 56, mask: {57, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:35:20.571536647 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 51391, index: 37, mask: {38, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+2026-08-30 17:35:25 | INFO | TFT training started | epochs=100 batch=256 devices=0 precision=bf16-mixed
+/home/ud202670025/.venvs/cp202611-forecast-v052/lib/python3.12/site-packages/lightning/pytorch/utilities/parsing.py:213: Attribute 'loss' is an instance of `nn.Module` and is already saved during checkpointing. It is recommended to ignore them using `self.save_hyperparameters(ignore=['loss'])`.
+/home/ud202670025/.venvs/cp202611-forecast-v052/lib/python3.12/site-packages/lightning/pytorch/utilities/parsing.py:213: Attribute 'logging_metrics' is an instance of `nn.Module` and is already saved during checkpointing. It is recommended to ignore them using `self.save_hyperparameters(ignore=['logging_metrics'])`.
+INFO: Using bfloat16 Automatic Mixed Precision (AMP)
+INFO: GPU available: True (cuda), used: True
+INFO: TPU available: False, using: 0 TPU cores
+INFO: 💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+INFO: 💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+INFO: You are using a CUDA device ('NVIDIA A100-SXM4-80GB') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+INFO: LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/home/ud202670025/.venvs/cp202611-forecast-v052/lib/python3.12/site-packages/lightning/pytorch/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+/home/ud202670025/.venvs/cp202611-forecast-v052/lib/python3.12/site-packages/lightning/pytorch/loops/fit_loop.py:321: The number of training batches (11) is smaller than the logging interval Trainer(log_every_n_steps=50). Set a lower value for log_every_n_steps if you want to see logs for the training epoch.
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:865: UserWarning: upsample_linear1d_backward_out_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:160.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+2026-08-30 17:35:33 | INFO | TFT epoch 1 | train=38.603512 val=36.641262 | epoch=00:00:04 elapsed=00:00:07 ETA=00:11:19
+2026-08-30 17:35:37 | INFO | TFT epoch 2 | train=59.030369 val=23.285744 | epoch=00:00:04 elapsed=00:00:11 ETA=00:09:07
+2026-08-30 17:35:42 | INFO | TFT epoch 3 | train=32.150833 val=22.085346 | epoch=00:00:04 elapsed=00:00:15 ETA=00:08:20
+2026-08-30 17:35:46 | INFO | TFT epoch 4 | train=25.317987 val=21.208002 | epoch=00:00:04 elapsed=00:00:20 ETA=00:07:53
+2026-08-30 17:35:50 | INFO | TFT epoch 5 | train=20.864691 val=19.723692 | epoch=00:00:04 elapsed=00:00:24 ETA=00:07:36
+2026-08-30 17:35:54 | INFO | TFT epoch 6 | train=19.464161 val=18.905891 | epoch=00:00:04 elapsed=00:00:28 ETA=00:07:23
+2026-08-30 17:35:59 | INFO | TFT epoch 7 | train=16.970676 val=20.276007 | epoch=00:00:04 elapsed=00:00:33 ETA=00:07:13
+2026-08-30 17:36:03 | INFO | TFT epoch 8 | train=15.748593 val=19.005062 | epoch=00:00:04 elapsed=00:00:37 ETA=00:07:04
+2026-08-30 17:36:07 | INFO | TFT epoch 9 | train=16.930899 val=17.220257 | epoch=00:00:04 elapsed=00:00:41 ETA=00:06:56
+2026-08-30 17:36:12 | INFO | TFT epoch 10 | train=14.847080 val=18.860275 | epoch=00:00:04 elapsed=00:00:45 ETA=00:06:48
+2026-08-30 17:36:16 | INFO | TFT epoch 11 | train=12.854095 val=17.787945 | epoch=00:00:04 elapsed=00:00:50 ETA=00:06:42
+2026-08-30 17:36:20 | INFO | TFT epoch 12 | train=12.328809 val=20.888136 | epoch=00:00:04 elapsed=00:00:54 ETA=00:06:35
+2026-08-30 17:36:24 | INFO | TFT epoch 13 | train=12.427293 val=19.908892 | epoch=00:00:04 elapsed=00:00:58 ETA=00:06:29
+2026-08-30 17:36:29 | INFO | TFT epoch 14 | train=11.295741 val=20.613733 | epoch=00:00:04 elapsed=00:01:02 ETA=00:06:23
+2026-08-30 17:36:33 | INFO | TFT epoch 15 | train=10.449874 val=20.958576 | epoch=00:00:04 elapsed=00:01:07 ETA=00:06:18
+2026-08-30 17:36:37 | INFO | TFT epoch 16 | train=10.316051 val=21.178207 | epoch=00:00:04 elapsed=00:01:11 ETA=00:06:13
+2026-08-30 17:36:41 | INFO | TFT epoch 17 | train=11.368307 val=20.630373 | epoch=00:00:04 elapsed=00:01:15 ETA=00:06:07
+2026-08-30 17:36:46 | INFO | TFT epoch 18 | train=9.348349 val=20.947830 | epoch=00:00:04 elapsed=00:01:19 ETA=00:06:02
+2026-08-30 17:36:50 | INFO | TFT epoch 19 | train=9.737032 val=20.453634 | epoch=00:00:04 elapsed=00:01:24 ETA=00:05:57
+2026-08-30 17:36:54 | INFO | TFT epoch 20 | train=8.647246 val=20.401321 | epoch=00:00:04 elapsed=00:01:28 ETA=00:05:52
+2026-08-30 17:36:58 | INFO | TFT epoch 21 | train=7.840735 val=22.383194 | epoch=00:00:04 elapsed=00:01:32 ETA=00:05:47
+2026-08-30 17:37:03 | INFO | TFT epoch 22 | train=7.574081 val=24.194685 | epoch=00:00:04 elapsed=00:01:37 ETA=00:05:42
+2026-08-30 17:37:07 | INFO | TFT epoch 23 | train=7.201360 val=20.060247 | epoch=00:00:04 elapsed=00:01:41 ETA=00:05:37
+2026-08-30 17:37:11 | INFO | TFT epoch 24 | train=7.754934 val=20.472864 | epoch=00:00:04 elapsed=00:01:45 ETA=00:05:33
+2026-08-30 17:37:16 | INFO | TFT epoch 25 | train=7.740407 val=22.393074 | epoch=00:00:04 elapsed=00:01:49 ETA=00:05:28
+2026-08-30 17:37:20 | INFO | TFT epoch 26 | train=7.006557 val=20.470350 | epoch=00:00:04 elapsed=00:01:54 ETA=00:05:23
+2026-08-30 17:37:24 | INFO | TFT epoch 27 | train=6.800095 val=23.054531 | epoch=00:00:04 elapsed=00:01:58 ETA=00:05:19
+2026-08-30 17:37:28 | INFO | TFT epoch 28 | train=6.048743 val=22.708246 | epoch=00:00:04 elapsed=00:02:02 ETA=00:05:14
+2026-08-30 17:37:33 | INFO | TFT epoch 29 | train=8.024384 val=20.747387 | epoch=00:00:04 elapsed=00:02:07 ETA=00:05:10
+2026-08-30 17:37:37 | INFO | TFT epoch 30 | train=7.923332 val=23.791393 | epoch=00:00:04 elapsed=00:02:11 ETA=00:05:06
+2026-08-30 17:37:41 | INFO | TFT epoch 31 | train=6.820248 val=20.902712 | epoch=00:00:04 elapsed=00:02:15 ETA=00:05:01
+2026-08-30 17:37:46 | INFO | TFT epoch 32 | train=6.243761 val=21.951059 | epoch=00:00:04 elapsed=00:02:19 ETA=00:04:56
+2026-08-30 17:37:50 | INFO | TFT epoch 33 | train=6.032806 val=22.109617 | epoch=00:00:04 elapsed=00:02:24 ETA=00:04:52
+2026-08-30 17:37:54 | INFO | TFT epoch 34 | train=6.094851 val=23.708986 | epoch=00:00:04 elapsed=00:02:28 ETA=00:04:47
+2026-08-30 17:37:59 | INFO | TFT epoch 35 | train=6.634710 val=22.616961 | epoch=00:00:04 elapsed=00:02:32 ETA=00:04:43
+2026-08-30 17:38:03 | INFO | TFT epoch 36 | train=5.832094 val=25.011324 | epoch=00:00:04 elapsed=00:02:37 ETA=00:04:38
+2026-08-30 17:38:07 | INFO | TFT epoch 37 | train=5.111666 val=22.423441 | epoch=00:00:04 elapsed=00:02:41 ETA=00:04:34
+2026-08-30 17:38:11 | INFO | TFT epoch 38 | train=5.724103 val=21.635710 | epoch=00:00:04 elapsed=00:02:45 ETA=00:04:29
+2026-08-30 17:38:16 | INFO | TFT epoch 39 | train=5.532403 val=22.615124 | epoch=00:00:04 elapsed=00:02:50 ETA=00:04:25
+2026-08-30 17:38:20 | INFO | TFT epoch 40 | train=5.399702 val=23.035406 | epoch=00:00:04 elapsed=00:02:54 ETA=00:04:21
+2026-08-30 17:38:24 | INFO | TFT epoch 41 | train=6.762057 val=23.619768 | epoch=00:00:04 elapsed=00:02:58 ETA=00:04:16
+2026-08-30 17:38:28 | INFO | TFT epoch 42 | train=5.428198 val=23.670841 | epoch=00:00:04 elapsed=00:03:02 ETA=00:04:12
+2026-08-30 17:38:33 | INFO | TFT epoch 43 | train=4.574096 val=23.112350 | epoch=00:00:04 elapsed=00:03:06 ETA=00:04:07
+2026-08-30 17:38:37 | INFO | TFT epoch 44 | train=4.465105 val=24.441330 | epoch=00:00:04 elapsed=00:03:11 ETA=00:04:03
+2026-08-30 17:38:41 | INFO | TFT epoch 45 | train=5.972623 val=23.261768 | epoch=00:00:04 elapsed=00:03:15 ETA=00:03:58
+2026-08-30 17:38:45 | INFO | TFT epoch 46 | train=4.832274 val=22.066074 | epoch=00:00:04 elapsed=00:03:19 ETA=00:03:54
+2026-08-30 17:38:50 | INFO | TFT epoch 47 | train=4.371037 val=25.053953 | epoch=00:00:04 elapsed=00:03:24 ETA=00:03:50
+2026-08-30 17:38:54 | INFO | TFT epoch 48 | train=4.947994 val=22.805489 | epoch=00:00:04 elapsed=00:03:28 ETA=00:03:45
+2026-08-30 17:38:58 | INFO | TFT epoch 49 | train=4.508215 val=24.066523 | epoch=00:00:04 elapsed=00:03:32 ETA=00:03:41
+2026-08-30 17:39:03 | INFO | TFT epoch 50 | train=4.022545 val=24.641994 | epoch=00:00:04 elapsed=00:03:36 ETA=00:03:36
+2026-08-30 17:39:07 | INFO | TFT epoch 51 | train=3.947746 val=24.881311 | epoch=00:00:04 elapsed=00:03:41 ETA=00:03:32
+2026-08-30 17:39:11 | INFO | TFT epoch 52 | train=3.847503 val=23.987461 | epoch=00:00:04 elapsed=00:03:45 ETA=00:03:28
+2026-08-30 17:39:15 | INFO | TFT epoch 53 | train=4.093983 val=26.595350 | epoch=00:00:04 elapsed=00:03:49 ETA=00:03:23
+2026-08-30 17:39:20 | INFO | TFT epoch 54 | train=4.546985 val=25.529745 | epoch=00:00:04 elapsed=00:03:54 ETA=00:03:19
+2026-08-30 17:39:24 | INFO | TFT epoch 55 | train=3.937433 val=23.573318 | epoch=00:00:04 elapsed=00:03:58 ETA=00:03:15
+2026-08-30 17:39:28 | INFO | TFT epoch 56 | train=3.445988 val=25.894121 | epoch=00:00:04 elapsed=00:04:02 ETA=00:03:10
+2026-08-30 17:39:33 | INFO | TFT epoch 57 | train=3.554185 val=25.777012 | epoch=00:00:04 elapsed=00:04:07 ETA=00:03:06
+2026-08-30 17:39:37 | INFO | TFT epoch 58 | train=3.298495 val=22.326183 | epoch=00:00:04 elapsed=00:04:11 ETA=00:03:02
+2026-08-30 17:39:41 | INFO | TFT epoch 59 | train=3.482486 val=24.529863 | epoch=00:00:04 elapsed=00:04:15 ETA=00:02:57
+Epoch 58/99 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11/11 0:00:03 • 0:00:00 3.29it/s v_num: 2.000 train_loss_step: 3.303 val_loss: 24.530            
+                                                                                      train_loss_epoch: 3.090                                         
+/home/ud202670025/CP-202611-upgraded-deep-learning/cp-202611/thermanexus/control/forecast.py:589: TracerWarning: torch.tensor results are registered as constants in the trace. You can safely ignore this warning if you use this function to create tensors out of constant variables that would be the same every time you call this function. In any other case, this might cause the trace to be incorrect.
+  target_scale = torch.tensor([[1.0, 1.0]], dtype=encoder_cont.dtype).expand(batch_size, 2)
+/home/ud202670025/.venvs/cp202611-forecast-v052/lib/python3.12/site-packages/pytorch_forecasting/models/temporal_fusion_transformer/_tft.py:543: TracerWarning: Converting a tensor to a Python integer might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  max_encoder_length = int(encoder_lengths.max())
+/home/ud202670025/.venvs/cp202611-forecast-v052/lib/python3.12/site-packages/pytorch_forecasting/models/nn/rnn.py:125: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  assert min_length >= 0, "sequence lengths must be great equals 0"
+/home/ud202670025/.venvs/cp202611-forecast-v052/lib/python3.12/site-packages/pytorch_forecasting/models/nn/rnn.py:127: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if max_length == 0:
+/home/ud202670025/.venvs/cp202611-forecast-v052/lib/python3.12/site-packages/pytorch_forecasting/models/nn/rnn.py:159: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if min_length == 0:
+/home/ud202670025/.venvs/cp202611-forecast-v052/lib/python3.12/site-packages/pytorch_forecasting/models/temporal_fusion_transformer/sub_modules.py:466: TracerWarning: torch.as_tensor results are registered as constants in the trace. You can safely ignore this warning if you use this function to create tensors out of constant variables that would be the same every time you call this function. In any other case, this might cause the trace to be incorrect.
+  dimension = torch.as_tensor(
+[W830 17:39:43.379973518 shape_type_inference.cpp:1994] Warning: The shape inference of prim::PackPadded type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function. (function UpdateReliable)
+[W830 17:39:43.380007275 shape_type_inference.cpp:1994] Warning: The shape inference of prim::PackPadded type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function. (function UpdateReliable)
+/usr/local/lib/python3.12/dist-packages/torch/onnx/_internal/torchscript_exporter/symbolic_opset9.py:4477: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with LSTM can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. 
+  return _generic_rnn(
+[W830 17:39:43.426114861 shape_type_inference.cpp:1994] Warning: The shape inference of prim::PadPacked type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function. (function UpdateReliable)
+[W830 17:39:43.429095344 shape_type_inference.cpp:1994] Warning: The shape inference of prim::PackPadded type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function. (function UpdateReliable)
+[W830 17:39:43.429110604 shape_type_inference.cpp:1994] Warning: The shape inference of prim::PackPadded type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function. (function UpdateReliable)
+[W830 17:39:43.471987858 shape_type_inference.cpp:1994] Warning: The shape inference of prim::PadPacked type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function. (function UpdateReliable)
+[1;31m2026-08-30 17:39:44.044204003 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52114, index: 0, mask: {1, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.044227359 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52115, index: 1, mask: {2, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.044251407 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52116, index: 2, mask: {3, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.044276758 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52117, index: 3, mask: {4, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.044331527 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52118, index: 4, mask: {5, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.061640897 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52144, index: 30, mask: {31, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.061727661 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52137, index: 23, mask: {24, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.067708105 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52135, index: 21, mask: {22, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.067735139 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52140, index: 26, mask: {27, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.067832794 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52145, index: 31, mask: {32, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.067874677 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52146, index: 32, mask: {33, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.067802102 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52139, index: 25, mask: {26, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.067966310 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52147, index: 33, mask: {34, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.067796641 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52143, index: 29, mask: {30, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.079720115 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52136, index: 22, mask: {23, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.079722910 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52141, index: 27, mask: {28, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.083705805 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52142, index: 28, mask: {29, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.087705503 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52138, index: 24, mask: {25, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.087735633 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52166, index: 52, mask: {53, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.091703809 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52149, index: 35, mask: {36, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.091724921 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52168, index: 54, mask: {55, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.093589374 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52158, index: 44, mask: {45, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.095706663 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52169, index: 55, mask: {56, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.095729578 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52160, index: 46, mask: {47, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.098951463 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52170, index: 56, mask: {57, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.095706683 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52159, index: 45, mask: {46, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.099697002 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52157, index: 43, mask: {44, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.099702183 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52171, index: 57, mask: {58, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.099724437 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52156, index: 42, mask: {43, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.103694777 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52161, index: 47, mask: {48, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.103701360 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52155, index: 41, mask: {42, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.103711750 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52173, index: 59, mask: {60, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.103720348 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52162, index: 48, mask: {49, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.106424318 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52151, index: 37, mask: {38, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.106469138 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52150, index: 36, mask: {37, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.106581512 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52153, index: 39, mask: {40, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.106646492 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52154, index: 40, mask: {41, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.106706942 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52152, index: 38, mask: {39, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.107694826 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52174, index: 60, mask: {61, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.110988092 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52175, index: 61, mask: {62, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.103694877 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52172, index: 58, mask: {59, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.111695826 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52176, index: 62, mask: {63, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.112170043 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52164, index: 50, mask: {51, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.087708519 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52148, index: 34, mask: {35, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.091705231 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52167, index: 53, mask: {54, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.119695834 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52163, index: 49, mask: {50, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-08-30 17:39:44.123698007 [E:onnxruntime:Default, env.cc:232 ThreadMain] pthread_setaffinity_np failed for thread: 52165, index: 51, mask: {52, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+2026-08-30 17:39:44 | INFO | TFT training finished | elapsed=00:04:19
+2026-08-30 17:39:44 | INFO | TFT internal metrics | best validation loss=17.220257 epochs=59
+2026-08-30 17:39:44 | INFO | Persistence held-out test evaluation started
+2026-08-30 17:39:44 | INFO | Persistence test windows 1/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 2/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 3/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 4/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 5/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 6/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 7/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 8/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 9/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 10/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 11/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 12/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:44 | INFO | Persistence test windows 13/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | Persistence test finished | windows=13 RMSE=56.10338 MAE=34.42008 sMAPE=89.42% coverage=75.80% elapsed=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive held-out test evaluation started
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 1/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 2/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 3/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 4/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 5/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 6/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 7/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 8/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 9/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 10/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 11/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 12/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test windows 13/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | SeasonalNaive test finished | windows=13 RMSE=42.90870 MAE=29.28986 sMAPE=67.02% coverage=62.18% elapsed=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost held-out test evaluation started
+2026-08-30 17:39:45 | INFO | XGBoost test windows 1/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 2/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 3/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 4/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 5/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 6/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 7/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 8/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 9/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 10/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 11/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 12/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:45 | INFO | XGBoost test windows 13/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | XGBoost test finished | windows=13 RMSE=23.16025 MAE=15.87663 sMAPE=105.26% coverage=91.19% elapsed=00:00:01
+2026-08-30 17:39:46 | INFO | TCN held-out test evaluation started
+2026-08-30 17:39:46 | INFO | TCN test windows 1/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 2/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 3/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 4/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 5/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 6/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 7/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 8/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 9/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 10/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 11/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 12/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test windows 13/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:46 | INFO | TCN test finished | windows=13 RMSE=28.47817 MAE=17.80153 sMAPE=140.06% coverage=84.62% elapsed=00:00:01
+2026-08-30 17:39:46 | INFO | TFT held-out test evaluation started
+2026-08-30 17:39:47 | INFO | TFT test windows 1/13 | elapsed=00:00:00 ETA=00:00:03
+2026-08-30 17:39:47 | INFO | TFT test windows 2/13 | elapsed=00:00:00 ETA=00:00:01
+2026-08-30 17:39:47 | INFO | TFT test windows 3/13 | elapsed=00:00:00 ETA=00:00:01
+2026-08-30 17:39:47 | INFO | TFT test windows 4/13 | elapsed=00:00:00 ETA=00:00:01
+2026-08-30 17:39:47 | INFO | TFT test windows 5/13 | elapsed=00:00:01 ETA=00:00:01
+2026-08-30 17:39:47 | INFO | TFT test windows 6/13 | elapsed=00:00:01 ETA=00:00:01
+2026-08-30 17:39:48 | INFO | TFT test windows 7/13 | elapsed=00:00:01 ETA=00:00:01
+2026-08-30 17:39:48 | INFO | TFT test windows 8/13 | elapsed=00:00:02 ETA=00:00:01
+2026-08-30 17:39:48 | INFO | TFT test windows 9/13 | elapsed=00:00:02 ETA=00:00:01
+2026-08-30 17:39:48 | INFO | TFT test windows 10/13 | elapsed=00:00:02 ETA=00:00:01
+2026-08-30 17:39:48 | INFO | TFT test windows 11/13 | elapsed=00:00:02 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | TFT test windows 12/13 | elapsed=00:00:02 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | TFT test windows 13/13 | elapsed=00:00:02 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | TFT test finished | windows=13 RMSE=115.41309 MAE=113.77940 sMAPE=153.53% coverage=0.00% elapsed=00:00:03
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble held-out test evaluation started
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 1/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 2/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 3/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 4/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 5/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 6/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 7/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 8/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 9/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 10/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 11/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 12/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:49 | INFO | XGB+TCN Ensemble test windows 13/13 | elapsed=00:00:00 ETA=00:00:00
+2026-08-30 17:39:50 | INFO | XGB+TCN Ensemble test finished | windows=13 RMSE=22.79262 MAE=15.52990 sMAPE=132.65% coverage=89.58% elapsed=00:00:01
+2026-08-30 17:39:52 | INFO | Experiment finished | total elapsed=00:05:05 | output=/home/ud202670025/CP-202611-upgraded-deep-learning/cp-202611/artifacts/forecast_benchmark/slurm_198883/seed42
+
+Forecast benchmark (held-out final 15%)
+Model                        RMSE        MAE      sMAPE   Coverage    Pinball
+XGB+TCN Ensemble           22.793     15.530      1.327      0.896      4.972
+XGBoost                    23.160     15.877      1.053      0.912      5.106
+TCN                        28.478     17.802      1.401      0.846      5.650
+SeasonalNaive              42.909     29.290      0.670      0.622     12.175
+Persistence                56.103     34.420      0.894      0.758     11.875
+TFT                       115.413    113.779      1.535      0.000     56.313
+
+Artifacts written to: /home/ud202670025/CP-202611-upgraded-deep-learning/cp-202611/artifacts/forecast_benchmark/slurm_198883/seed42
