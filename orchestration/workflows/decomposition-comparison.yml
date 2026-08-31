@@ -1,0 +1,22 @@
+name: decomposition-comparison
+description: 分解策略对比——同一场景跑 4 种策略并对比结果
+
+stages:
+  - id: investment
+    description: 投资 LP（内部根据 zone 数自动选择策略）
+    params:
+      scenario_id: virtual-north-001
+
+  - id: operation
+    depends_on: [investment]
+
+  - id: materialize
+    depends_on: [operation]
+
+  - id: pareto
+    depends_on: [operation]
+    params:
+      n_points: 5
+
+  - id: sensitivity
+    depends_on: [materialize]

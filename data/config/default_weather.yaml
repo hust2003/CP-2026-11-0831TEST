@@ -1,0 +1,17 @@
+# 气象数据默认值——data/pipeline.py + data/weather.py 的硬编码 fallback 迁移至此。
+
+# 气象站坐标兜底：station_id 不可解析时的回退坐标（默认北京）。
+fallback_station:
+  lat: 40.0
+  lon: 116.0
+
+# 合成气象参数：无本地文件且 Open-Meteo 不可用时的兜底。
+synthetic:
+  # 典型年基础负荷 [MW]
+  base_load: 50.0
+  # 日振幅 [MW]
+  daily_amplitude: 30.0
+  # 年振幅 [MW]
+  yearly_amplitude: 10.0
+  # 时间步数
+  n_timesteps: 3648

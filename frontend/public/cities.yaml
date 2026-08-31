@@ -1,0 +1,49 @@
+# 城市物理地图 —— 前端展示白名单。
+#
+# 只有列在这里的城市才会出现在 /city 下拉列表中。
+# 新增 compose 城市时，在这里加一行即可上线展示；注释掉即下线，无需重跑 composer。
+#
+# 人口/面积来自 CNKI 统计年鉴（composer meta.json 的 demographics），
+# tileCount 来自 compose 产出的 n_buildings。这些值由 composer 写入 meta.json，
+# 此处仅作前端展示用——修改展示数据请同步 meta.json 或此处均可。
+
+cities:
+  - name: 成都
+    populationWan: 2093.8
+    totalFloorAreaWanM2: 6361.0
+    tileCount: 812184
+
+  - name: 武汉
+    populationWan: 1244.8
+    totalFloorAreaWanM2: 887.0
+    tileCount: 545465
+
+  - name: 沈阳
+    populationWan: 907.0
+    totalFloorAreaWanM2: 45404.0
+    tileCount: 254824
+
+  - name: 济南
+    populationWan: 920.2
+    totalFloorAreaWanM2: 36759.0
+    tileCount: 260216
+
+  - name: 西安
+    populationWan: 1218.3
+    totalFloorAreaWanM2: 44024.0
+    tileCount: 543275
+
+  - name: 乌海
+    populationWan: 55.7
+    totalFloorAreaWanM2: 2429.0
+    tileCount: 36383
+
+  - name: 酒泉
+    populationWan: 105.6
+    totalFloorAreaWanM2: 1630.0
+    tileCount: 38932
+
+  - name: virtual-small-001
+    populationWan: 27.6
+    totalFloorAreaWanM2: 1200.0
+    tileCount: 5892

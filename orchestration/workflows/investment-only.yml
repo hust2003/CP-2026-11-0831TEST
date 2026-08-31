@@ -1,0 +1,4 @@
+name: investment-only
+description: 仅投资优化（快速估算）
+stages:
+  - id: investment

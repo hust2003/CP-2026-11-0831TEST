@@ -1,0 +1,9 @@
+# Binary database artifacts are reproducible from data/raw via their builder
+# scripts; track with LFS so the repo stays lean.
+data/processed/**/*.db filter=lfs diff=lfs merge=lfs -text
+data/processed/osm/*.osm.pbf filter=lfs diff=lfs merge=lfs -text
+data/composed/osm-svg/*.osm.svg filter=lfs diff=lfs merge=lfs -text
+
+# Forecast benchmark model artifacts are large generated files. Keep them in
+# LFS so HTTPS pushes stay below the Gitea reverse-proxy request limit.
+artifacts/forecast_benchmark/**/models/** filter=lfs diff=lfs merge=lfs -text

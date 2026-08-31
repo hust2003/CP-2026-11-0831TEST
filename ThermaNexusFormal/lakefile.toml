@@ -1,0 +1,14 @@
+name = "ThermaNexusFormal"
+version = "0.1.0"
+defaultTargets = ["thermanexusformal"]
+
+[[lean_lib]]
+name = "ThermaNexusFormal"
+
+[[lean_exe]]
+name = "thermanexusformal"
+root = "Main"
+
+[[require]]
+name = "mathlib4"
+git = "https://github.com/leanprover-community/mathlib4"

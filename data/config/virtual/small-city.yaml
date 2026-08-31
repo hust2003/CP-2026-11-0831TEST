@@ -1,0 +1,31 @@
+# Example virtual city configuration.
+# Usage: uv run python -m composer virtual data/config/virtual/small-city.yaml
+
+city: "virtual-small-001"
+province: "陕西省"
+climate_zone: "2"
+center: {lon: 108.94, lat: 34.26}
+seed: 42
+
+scale:
+  preset: small
+  # Optional overrides (uncomment to use):
+  # n_buildings: 500
+  # n_clusters: 4
+  # radius_km: 3.0
+
+layout:
+  cluster_std_km: 0.8
+  road_grid_spacing_m: 200
+  building_type_mix:
+    residential: 0.65
+    commercial: 0.20
+    public: 0.10
+    industrial: 0.05
+
+demographics:
+  population_total: 300000
+  heating_area_10k_m2: 1200
+  heating_area_residential_10k_m2: 900
+  heating_area_public_10k_m2: 300
+  # built_up_area_km2 deliberately omitted -> None -> disables synthetic infill

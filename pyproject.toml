@@ -1,0 +1,235 @@
+[project]
+name = "thermanexus"
+version = "0.5.2"
+description = "面向供热格局变革的城镇供热源荷匹配与规划寻优模型构建 — ThermaNexus 核心计算引擎"
+requires-python = ">=3.12"
+readme = "HANDOFF.md"
+license = { text = "MIT" }
+dependencies = [
+    "fastapi>=0.137.2",
+    "highspy>=1.14.0",
+    "httpx>=0.28.1",
+    "numpy>=1.26",
+    "onnx>=1.18.0",
+    "onnxruntime>=1.27.0",
+    "pandas>=2",
+    "pyarrow>=24.0.0",
+    "pydantic>=2",
+    "pytorch-forecasting>=1.1.0",
+    "pyyaml>=6.0",
+    "scikit-learn-extra>=0.3",
+    "torch>=2.4",
+    "scipy>=1.15",
+    "uvicorn[standard]>=0.49.0",
+    "onnxscript>=0.7.1",
+    "onnxconverter_common>=0.15",
+    "affine>=3.0.0",
+]
+
+[project.optional-dependencies]
+ml = [
+    "xgboost>=2.1",
+    "scikit-learn>=1.6",
+    "matplotlib>=3.9",
+]
+composer = [
+    "affine>=2.4",
+    "geopandas>=1.0",
+    "opensimplex>=0.4",
+    "pyogrio>=0.9",
+    "scikit-image>=0.24",
+    "shapely>=2.0",
+    "pyproj>=3.7",
+    "scikit-learn>=1.6",
+    "pmtiles>=3.7.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-cov>=5",
+    "ruff>=0.11",
+    "mypy>=1.14",
+    "pyomo>=6.10.1",
+    "highspy>=1.5.0",
+    "types-pyyaml>=6.0.12.20260518",
+    "pdoc>=16.0.0",
+    "pydeps>=3.0.6",
+    "pandas-stubs",
+    "matplotlib>=3.9",
+]
+composer = [
+    "geopandas>=1.0",
+    "pyogrio>=0.9",
+    "shapely>=2.0",
+    "pyproj>=3.7",
+    "scikit-learn>=1.6",
+    "osmium>=4.3.1",
+    "pmtiles>=3.7.0",
+]
+thermasim = [
+    "geopandas>=1.0",
+    "pyogrio>=0.9",
+]
+
+# ── ruff: linter ──────────────────────────────────────────────
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = [
+    "E",     # pycodestyle errors
+    "F",     # pyflakes
+    "I",     # isort
+    "N",     # pep8-naming
+    "UP",    # pyupgrade
+    "B",     # flake8-bugbear
+    "SIM",   # flake8-simplify
+    "C4",    # flake8-comprehensions
+]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+"contracts/scenario.py" = ["N815"]
+"contracts/physical.py" = ["N815"]
+# ModelInput dataclass 字段——跨包契约命名，与 data pipeline 字段一一对应
+"contracts/model_input.py" = ["N815"]
+# 热物理量命名（T_indoor/T_min/T_max）——领域惯例，与 api/ 层 docstring 一致
+"thermanexus/analysis/quality.py" = ["N803", "N806"]
+# 造价单位命名（pipe_cost_CNY_per_m / civil_CNY_per_m / material_coef_CNY_per_mm_m）
+# ——backlog #5 规定函数名，与 reuse.py 的 pipe_unit_cost_CNY_per_MW_m 同惯例
+"thermanexus/forge/pipe_cost.py" = ["N802", "N803"]
+# 管网投资决策成本参数命名（fixed_cost_CNY / variable_cost_CNY_per_m 等）
+"thermanexus/forge/pipe_investment.py" = ["N803", "N806"]
+# 矩阵数学命名（X/X_centered，与教材记号一致）
+"thermanexus/optimization/warmstart.py" = ["N806"]
+# 测试夹具/断言的物理量命名（dT、T_out、CNY_per_MWh 等）——领域记号
+"tests/**" = ["N802", "N803", "N806", "N815"]
+"composer/constants.py" = ["N815", "N816"]
+# 热工量命名（dhw_tr_C/dhw_tl_winter_C/KR_TABLE）——领域惯例，与 qf/era 表一致
+"composer/pipeline.py" = ["N803", "N806"]
+# 栅格维度命名（H/W = height/width）——图像/栅格处理惯例，与 terrain.py 一致
+"composer/procedural_city/roads.py" = ["N803", "N806"]
+"tests/test_config.py" = ["N815"]
+# 模块 docstring 含 markdown 表格（数据报表说明），行长度可豁免
+"thermanexus/data_export.py" = ["E501"]
+"tests/test_scenario_builder.py" = ["F401", "I001"]
+"thermanexus/forge/scenario_builder.py" = ["N815", "B009"]
+"thermanexus/data/*.py" = ["N803", "N806"]
+"thermanexus/data/weather.py" = ["N803", "N806", "E501"]
+"thermanexus/physics/piecewise.py" = ["N803", "N806"]
+"thermanexus/optimization/constraints/_piecewise.py" = ["N803", "N806"]
+"tests/test_piecewise.py" = ["N803", "N806"]
+"tests/test_constraints/test_piecewise.py" = ["N803", "N806"]
+"tests/test_constraints/test_city_mode.py" = ["N815"]
+"tests/test_constraints/test_legacy_temp.py" = ["N815"]
+"tests/test_constraints/test_legacy_network.py" = ["N815"]
+"tests/test_base_model.py" = ["N803", "N815"]
+"thermanexus/physics/heat_source.py" = ["N803", "N806"]
+"tests/test_heat_source.py" = ["N803", "N806"]
+"thermanexus/physics/storage.py" = ["N802", "N803", "N806"]
+"tests/test_storage.py" = ["N802", "N803", "N806"]
+"thermanexus/analysis/comfort_quality.py" = ["N803", "N806", "SIM300"]
+"thermanexus/optimization/reuse.py" = ["N803", "N815"]
+"tests/test_optimization/test_reuse.py" = ["N803", "N815"]
+"tests/test_scripts/test_reuse_greenfield.py" = ["N803"]
+"tests/test_comfort_quality.py" = ["N803", "N806"]
+"thermanexus/control/mpc.py" = ["N803", "N806"]
+"tests/test_mpc.py" = ["N803", "N806"]
+"thermasim/models/rc_network.py" = ["N803", "N806"]
+"thermasim/models/hydraulics.py" = ["N803", "N806"]
+"tests/test_thermasim/test_rc_network.py" = ["N803", "N806"]
+"tests/test_thermasim/test_hydraulics.py" = ["N802", "N803", "N806"]
+"thermasim/generation/demand.py" = ["N803", "N806"]
+"tests/test_thermasim/test_demand.py" = ["N803", "N806"]
+"thermasim/simulation/source.py" = ["N803", "N806"]
+"thermasim/simulation/network.py" = ["N803", "N806"]
+"thermasim/simulation/storage.py" = ["N802", "N803", "N806"]
+"tests/test_thermasim/test_simulation_models.py" = ["N802", "N803", "N806"]
+"thermasim/simulation/building.py" = ["N803", "N806"]
+"thermasim/simulation/building_ensemble.py" = ["N803", "N806", "SIM300"]
+"thermasim/simulation/engine.py" = ["N803", "N806"]
+"thermasim/data/composer_bridge.py" = ["N803", "N806"]
+"thermasim/data/derived.py" = ["N803", "N806"]
+"thermasim/data/sim_spec_assembler.py" = ["N803", "N806"]
+"thermanexus/forge/derived_writer.py" = ["N803", "N806"]
+# MLP 代理模型数学命名（X/Y 矩阵、supply_temp_C/return_temp_C 热工量）——对齐 warmstart_mlp.py 记号
+"thermanexus/forge/surrogate_mlp.py" = ["N803", "N806"]
+"contracts/sim_spec.py" = ["N803", "N806", "N815"]
+"tests/test_thermasim/test_sim_spec.py" = ["N803", "N806"]
+"tests/test_thermasim/test_building_ensemble.py" = ["N803", "N806"]
+"tests/test_thermasim/test_composer_bridge.py" = ["N803", "N806"]
+"tests/test_thermasim/test_simulation_noise.py" = ["N802", "N803", "N806"]
+"tests/test_thermasim/test_engine.py" = ["N803", "N806"]
+"thermanexus/optimization/route_compare.py" = ["N815"]
+"tests/test_optimization/test_route_compare.py" = ["N815", "E501", "C408"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+
+# ── mypy: type checker ─────────────────────────────────────────
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+exclude = [
+    "^tests/",             # tests may use fixtures without explicit types
+    "^orchestration/tests/",  # same rationale as ^tests/
+    "^scripts/",           # CLI scripts, less strict
+    "^app/",               # TypeScript project, not Python
+]
+warn_unreachable = true
+warn_unused_ignores = true
+enable_error_code = ["ignore-without-code", "redundant-expr"]
+
+# 第三方库无 stubs / 未提供 py.typed 标记——类型注解价值在本项目代码，
+# 不依赖第三方 stub 覆盖
+[[tool.mypy.overrides]]
+module = [
+    "pyomo.*",
+    "highspy.*",
+    "geopandas.*",
+    "shapely.*",
+    "onnxruntime.*",
+    "sklearn.*",
+    "scipy.*",
+    "pyogrio.*",
+    "pytorch_forecasting.*",
+    "onnxconverter_common.*",
+]
+ignore_missing_imports = true
+
+# ── pytest: tests + coverage ───────────────────────────────────
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "orchestration/tests"]
+addopts = [
+    "-v",
+    "--cov=thermanexus",
+    "--cov=thermasim",
+    "--cov=orchestration",
+    "--cov=composer",
+    "--cov-report=term-missing",
+    "--cov-fail-under=80",
+]
+pythonpath = ["."]
+markers = [
+    "slow: end-to-end tests that solve real-city LPs (run with -m slow).",
+]
+
+[tool.coverage.run]
+source = ["thermanexus", "thermasim", "orchestration"]
+omit = ["thermanexus/visualization/*"]  # matplotlib, not in critical path
+
+[tool.coverage.report]
+exclude_also = [
+    "def __repr__",
+    "def __str__",
+    "raise NotImplementedError",
+    "if TYPE_CHECKING:",
+    "@abstractmethod",
+]

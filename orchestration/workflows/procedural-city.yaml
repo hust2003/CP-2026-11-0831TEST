@@ -1,0 +1,25 @@
+# 数据准备快捷入口（仅 procedural → compose → legacy → forge，不做优化）
+# 用法：POST /pipeline/run-workflow/procedural-city  {"scenario_id": "virtual-north-001"}
+name: procedural-city
+description: 数据准备快捷入口（仅数据准备层，不做优化/MPC）
+
+stages:
+  - id: procedural_city
+    description: 程序化城市生成（6 Stage）
+    params:
+      preset: medium
+
+  - id: compose
+    description: compose_city 12 步管线
+    depends_on: [procedural_city]
+
+  - id: legacy
+    description: 既有的热源/管网/换热站生成
+    depends_on: [compose]
+    params:
+      legacy_yaml: data/config/legacy/legacy.yaml
+      defaults_yaml: data/config/legacy/defaults.yaml
+
+  - id: forge
+    description: ScenarioModel 装配
+    depends_on: [legacy]

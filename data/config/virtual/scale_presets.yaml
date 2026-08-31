@@ -1,0 +1,34 @@
+# Scale presets for virtual city generator.
+# Each range [min, max] is uniformly sampled at generation time.
+# Same preset yields different cities per run (unless seed is fixed).
+
+scales:
+  tiny:
+    n_buildings: [500, 1500]
+    n_clusters: [2, 4]
+    radius_km: [1.0, 3.0]
+    population: [30000, 100000]
+
+  small:
+    n_buildings: [5000, 15000]
+    n_clusters: [3, 6]
+    radius_km: [3.0, 8.0]
+    population: [100000, 500000]
+
+  medium:
+    n_buildings: [30000, 80000]
+    n_clusters: [5, 10]
+    radius_km: [8.0, 20.0]
+    population: [500000, 2000000]
+
+  large:
+    n_buildings: [100000, 300000]
+    n_clusters: [8, 16]
+    radius_km: [20.0, 50.0]
+    population: [2000000, 8000000]
+
+  xlarge:
+    n_buildings: [300000, 600000]
+    n_clusters: [12, 24]
+    radius_km: [50.0, 100.0]
+    population: [8000000, 20000000]

@@ -1,0 +1,14 @@
+# 建筑热工参数默认值——building_factory.py 的硬编码 fallback 迁移至此。
+# 这些值仅在 GB 50736 查表失败（building_type + era 无匹配）时使用。
+
+# 围护结构热工参数：GB 50736 表无匹配时的兜底。
+thermal_params:
+  U_wall: 0.60    # W/(m²·K)
+  U_roof: 0.45   # W/(m²·K)
+  SHGC: 0.50     # 太阳得热系数 [0,1]
+  ACH: 0.80      # 换气次数 [次/h]
+
+# 建筑高度估算：无 ML 高度数据时的均匀整数 fallback 范围 [层]。
+height_fallback:
+  min_floors: 1
+  max_floors: 6

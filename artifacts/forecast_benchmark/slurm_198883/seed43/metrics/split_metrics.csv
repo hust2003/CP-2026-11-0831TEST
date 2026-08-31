@@ -1,0 +1,128 @@
+model,split,metric,value
+XGBoost,train,samples,2821.0
+XGBoost,calibration,samples,583.0
+XGBoost,validation,samples,583.0
+XGBoost,test,samples,583.0
+XGBoost,train,mae,5.425890626594339
+XGBoost,train,rmse,7.598690436619603
+XGBoost,train,smape,0.29104098281739504
+XGBoost,train,interval_coverage,0.9993648824293986
+XGBoost,calibration,mae,25.475718354013782
+XGBoost,calibration,rmse,36.32541503252928
+XGBoost,calibration,smape,0.8138676593215407
+XGBoost,calibration,interval_coverage,0.7977773013150372
+XGBoost,test,mae,16.5221196864756
+XGBoost,test,rmse,24.622936848272047
+XGBoost,test,smape,1.0441839509189634
+XGBoost,test,interval_coverage,0.9066252144082333
+XGBoost Base Ablation,train,samples,2821.0
+XGBoost Base Ablation,calibration,samples,583.0
+XGBoost Base Ablation,validation,samples,583.0
+XGBoost Base Ablation,test,samples,583.0
+XGBoost Base Ablation,train,mae,6.0254919597310135
+XGBoost Base Ablation,train,rmse,8.49236115874414
+XGBoost Base Ablation,train,smape,0.30330999683061266
+XGBoost Base Ablation,train,interval_coverage,0.9976958525345622
+XGBoost Base Ablation,calibration,mae,25.6097556328373
+XGBoost Base Ablation,calibration,rmse,35.820322365232826
+XGBoost Base Ablation,calibration,smape,0.8432422878685922
+XGBoost Base Ablation,calibration,interval_coverage,0.7980631789594054
+XGBoost Base Ablation,test,mae,17.067104711157167
+XGBoost Base Ablation,test,rmse,24.942347884478988
+XGBoost Base Ablation,test,smape,1.099089379934086
+XGBoost Base Ablation,test,interval_coverage,0.8989779874213837
+TCN seed=42,validation,pinball_loss,18.850605010986328
+TCN seed=42,train,samples,2821.0
+TCN seed=42,validation,samples,583.0
+TCN seed=42,test,samples,583.0
+TCN seed=42,train,mae,91.29181671142578
+TCN seed=42,train,rmse,106.06818389892578
+TCN seed=42,train,smape,0.892258882522583
+TCN seed=42,train,interval_coverage,0.8029584662649178
+TCN seed=42,train,mean_pinball_loss,25.628252508269572
+TCN seed=42,validation,mae,68.01604461669922
+TCN seed=42,validation,rmse,77.07032775878906
+TCN seed=42,validation,smape,1.127457618713379
+TCN seed=42,validation,interval_coverage,0.839622641509434
+TCN seed=42,validation,mean_pinball_loss,18.85060543789906
+TCN seed=42,test,mae,48.710540771484375
+TCN seed=42,test,rmse,54.885406494140625
+TCN seed=42,test,smape,1.4395458698272705
+TCN seed=42,test,interval_coverage,0.8997641509433962
+TCN seed=42,test,mean_pinball_loss,12.928714121708321
+TCN seed=43,validation,pinball_loss,9.939040184020996
+TCN seed=43,train,samples,2821.0
+TCN seed=43,validation,samples,583.0
+TCN seed=43,test,samples,583.0
+TCN seed=43,train,mae,33.550437927246094
+TCN seed=43,train,rmse,46.25752258300781
+TCN seed=43,train,smape,0.6698777079582214
+TCN seed=43,train,interval_coverage,0.7918069833392414
+TCN seed=43,train,mean_pinball_loss,10.833873535880208
+TCN seed=43,validation,mae,29.035348892211914
+TCN seed=43,validation,rmse,43.114784240722656
+TCN seed=43,validation,smape,1.0959657430648804
+TCN seed=43,validation,interval_coverage,0.7275228702115495
+TCN seed=43,validation,mean_pinball_loss,9.939033133441944
+TCN seed=43,test,mae,16.308515548706055
+TCN seed=43,test,rmse,28.149654388427734
+TCN seed=43,test,smape,1.4495713710784912
+TCN seed=43,test,interval_coverage,0.8036377930245855
+TCN seed=43,test,mean_pinball_loss,5.429292801064634
+TCN,validation,pinball_loss,9.939040184020996
+TCN,train,samples,2821.0
+TCN,validation,samples,583.0
+TCN,test,samples,583.0
+TCN,train,mae,33.550437927246094
+TCN,train,rmse,46.25752258300781
+TCN,train,smape,0.6698777079582214
+TCN,train,interval_coverage,0.7918069833392414
+TCN,train,mean_pinball_loss,10.833873535880208
+TCN,validation,mae,29.035348892211914
+TCN,validation,rmse,43.114784240722656
+TCN,validation,smape,1.0959657430648804
+TCN,validation,interval_coverage,0.7275228702115495
+TCN,validation,mean_pinball_loss,9.939033133441944
+TCN,test,mae,16.308515548706055
+TCN,test,rmse,28.149654388427734
+TCN,test,smape,1.4495713710784912
+TCN,test,interval_coverage,0.8036377930245855
+TCN,test,mean_pinball_loss,5.429292801064634
+TCN seed=44,validation,pinball_loss,18.84549331665039
+TCN seed=44,train,samples,2821.0
+TCN seed=44,validation,samples,583.0
+TCN seed=44,test,samples,583.0
+TCN seed=44,train,mae,89.26883697509766
+TCN seed=44,train,rmse,103.43921661376953
+TCN seed=44,train,smape,0.8696668148040771
+TCN seed=44,train,interval_coverage,0.8764622474299893
+TCN seed=44,train,mean_pinball_loss,24.97000404687735
+TCN seed=44,validation,mae,68.32374572753906
+TCN seed=44,validation,rmse,77.29236602783203
+TCN seed=44,validation,smape,1.1124881505966187
+TCN seed=44,validation,interval_coverage,0.8869353916523728
+TCN seed=44,validation,mean_pinball_loss,18.84548071461256
+TCN seed=44,test,mae,50.564109802246094
+TCN seed=44,test,rmse,56.70295333862305
+TCN seed=44,test,smape,1.43447744846344
+TCN seed=44,test,interval_coverage,0.9247069754145226
+TCN seed=44,test,mean_pinball_loss,13.36072890559179
+TFT h32 l1 d0.2,train,timesteps,2940.0
+TFT h32 l1 d0.2,validation,timesteps,630.0
+TFT h32 l1 d0.3,train,timesteps,2940.0
+TFT h32 l1 d0.3,validation,timesteps,630.0
+TFT h32 l2 d0.2,train,timesteps,2940.0
+TFT h32 l2 d0.2,validation,timesteps,630.0
+TFT h32 l2 d0.3,train,timesteps,2940.0
+TFT h32 l2 d0.3,validation,timesteps,630.0
+TFT h64 l1 d0.2,train,timesteps,2940.0
+TFT h64 l1 d0.2,validation,timesteps,630.0
+TFT h64 l1 d0.3,train,timesteps,2940.0
+TFT h64 l1 d0.3,validation,timesteps,630.0
+TFT h64 l2 d0.2,train,timesteps,2940.0
+TFT h64 l2 d0.2,validation,timesteps,630.0
+TFT h64 l2 d0.3,train,timesteps,2940.0
+TFT h64 l2 d0.3,validation,timesteps,630.0
+TFT,train,timesteps,2940.0
+TFT,validation,timesteps,630.0
+XGB+TCN Ensemble,test,labels_used_for_weight,0.0

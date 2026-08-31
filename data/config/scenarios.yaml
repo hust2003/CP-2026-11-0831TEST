@@ -1,0 +1,98 @@
+scenarios:
+- id: xian-001
+  name: 西安
+  description: 西安市基准场景（寒冷地区）
+  base_preset: ''
+  created: '2026-07-22'
+  tags:
+  - 寒冷
+- id: chengdu-001
+  name: 成都
+  description: 成都市南方新建场景（夏热冬冷，江水源热泵规划中）
+  base_preset: ''
+  created: '2026-08-04'
+  tags:
+  - 夏热冬冷
+  - southern
+  - new-build
+  - heat-pump
+- id: wuhan-001
+  name: 武汉
+  description: 武汉市南方新建场景（夏热冬冷，13 区，含江水源热泵）
+  base_preset: ''
+  created: '2026-08-04'
+  tags:
+  - 夏热冬冷
+  - southern
+  - new-build
+  - heat-pump
+- id: virtual-north-001
+  name: 北方大型城市（虚拟）
+  description: 赛题场景一——北方大型城市新能源转型（5 zones / 7 源 / 既有 coal_chp 300MW + gas_boiler 200MW，存量转型）
+  base_preset: virtual-medium-001
+  created: '2026-08-17'
+  tags:
+  - 北方
+  - 大型
+  - 存量转型
+  - 热电联产
+  - virtual
+  - competition
+- id: virtual-smallcity-001
+  name: 北方中小城市（虚拟）
+  description: 赛题场景二——北方中小城市清洁替代（3 zones / 4 源 / 既有 gas_boiler 100MW）
+  base_preset: virtual-small-001
+  created: '2026-08-17'
+  tags:
+  - 北方
+  - 中小城市
+  - 清洁替代
+  - virtual
+  - competition
+- id: virtual-south-001
+  name: 南方集中供暖（虚拟）
+  description: 赛题场景三——南方集中供暖新建（4 zones / 4 源 / 无既有，greenfield）
+  base_preset: virtual-small-001
+  created: '2026-08-17'
+  tags:
+  - 南方
+  - 集中供暖
+  - 新建
+  - virtual
+  - competition
+- id: jinan-001
+  name: 济南
+  description: 济南市基准场景（寒冷地区，station_id=54823）
+  base_preset: ''
+  created: '2026-08-22'
+  tags:
+  - 寒冷
+  - 北方
+  - retrofit
+- id: jiuquan-001
+  name: 酒泉
+  description: 酒泉市基准场景（严寒地区，station_id=52533）
+  base_preset: ''
+  created: '2026-08-22'
+  tags:
+  - 严寒
+  - 北方
+  - retrofit
+- id: shenyang-001
+  name: 沈阳
+  description: 沈阳市基准场景（严寒地区，station_id=54342）
+  base_preset: ''
+  created: '2026-08-22'
+  tags:
+  - 严寒
+  - 北方
+  - retrofit
+- id: wuhai-001
+  name: 乌海
+  description: 乌海市基准场景（严寒地区，station_id=53513）
+  base_preset: ''
+  created: '2026-08-22'
+  tags:
+  - 严寒
+  - 北方
+  - retrofit

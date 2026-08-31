@@ -1,0 +1,9 @@
+# Legacy 生成器假设参数——每个值都会写入 legacy_meta.json 的 assumptions 留痕。
+
+capacity_margin: 0.35            # 管网设计裕度——剩余容量 = 裕度 × 现状负荷
+flow_velocity_m_per_s: 2.0       # 一级网设计流速 [m/s]
+supply_delta_t_c: 25.0           # 供回水温差 [°C]
+supply_temp_c: 95.0              # 既有管网供水温度 [°C]（老网可改 110）
+station_capacity_range_mw: [5.0, 20.0]   # 换热站单站容量区间
+station_replacement_cny_per_mw: 200000.0 # 换热站置换价值单价 [CNY/MW]
+secondary_branch_max_buildings: 20       # 二级网每枝最多建筑数

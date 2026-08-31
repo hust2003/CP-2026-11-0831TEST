@@ -1,0 +1,74 @@
+name: thermanexus
+
+services:
+  # ── Backend: FastAPI orchestration (唯一后端 :8002) ──────────────
+  orchestration:
+    build:
+      context: .
+      dockerfile: orchestration/Dockerfile
+    container_name: thermanexus-orchestration
+    ports:
+      - "8002:8002"
+    volumes:
+      # 代码热重载：挂载源码（生产环境可移除）
+      - ./orchestration:/app/orchestration:ro
+      - ./thermanexus:/app/thermanexus:ro
+      - ./thermasim:/app/thermasim:ro
+      - ./contracts:/app/contracts:ro
+      # 持久化数据卷
+      - thermanexus-data:/app/data
+      - thermanexus-models:/app/models
+    environment:
+      - THERMANEXUS_CONFIG_DIR=/app/data/derived
+      - THERMANEXUS_MODEL_DIR=/app/models/
+      - UV_NO_SYNC=1
+    env_file:
+      - .env
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8002/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    networks:
+      - thermanexus-net
+
+  # ── Frontend: Next.js 16 (:3000) ──────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: ../frontend/Dockerfile
+    container_name: thermanexus-frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      # 代码热重载：挂载源码（生产环境可移除）
+      - ./frontend/app:/app/app:ro
+      - ./frontend/components:/app/components:ro
+      - ./frontend/lib:/app/lib:ro
+      - ./frontend/types:/app/types:ro
+      - ./frontend/public:/app/public:ro
+      # 避免覆盖容器内 node_modules
+      - /app/node_modules
+    environment:
+      - NEXT_PUBLIC_API_URL=http://orchestration:8002
+      - NODE_ENV=development
+    env_file:
+      - .env
+    depends_on:
+      orchestration:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - thermanexus-net
+
+volumes:
+  thermanexus-data:
+    driver: local
+  thermanexus-models:
+    driver: local
+
+networks:
+  thermanexus-net:
+    driver: bridge

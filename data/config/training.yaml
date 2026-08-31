@@ -1,0 +1,101 @@
+# 训练超参 — TFT + ResMLP 分段管理。
+# 修改后立即生效，无需重启。
+# 与推导 25/26 超参规格对齐。
+
+seed: 42
+
+tft:
+  # ── 架构（推导 26 §3.4） ──
+  hidden_dim: 64
+  attention_heads: 4
+  lstm_layers: 1
+  dropout: 0.2
+  # ── 数据窗口 ──
+  past_window: 72
+  forecast_horizon: 48
+  quantiles: [0.1, 0.5, 0.9]
+  # ── 优化（推导 26 §7） ──
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  reduce_on_plateau_patience: 4
+  reduce_on_plateau_factor: 2.0
+  batch_size: 256
+  max_epochs: 500
+  # ── 训练控制 ──
+  early_stopping_patience: 12
+  gradient_clip_val: 1.0
+  # ── 合成数据参数（阶段 1） ──
+  synthetic:
+    n_timesteps: 3648
+    base_load: 50.0
+    daily_amplitude: 30.0
+    yearly_amplitude: 10.0
+    noise_std: 5.0
+
+resmlp:
+  # ── 架构（推导 26 §3.6） ──
+  hidden_dim: 512
+  n_residual_blocks: 5
+  dropout: 0.1
+  # ── 维度（阶段 1 兜底值，阶段 2 由 Config 推断） ──
+  state_dim: 80
+  action_dim: 32
+  # ── 优化 ──
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  scheduler: plateau
+  scheduler_patience: 4
+  scheduler_factor: 0.5
+  min_learning_rate: 0.000001
+  weight_decay: 0.0001
+  batch_size: 128
+  max_epochs: 500
+  # ── 训练控制 ──
+  early_stopping_patience: 20
+  gradient_clip_val: 1.0
+  # ── 约束惩罚系数（推导 26 §3.6） ──
+  lambda_balance: 1.0
+  lambda_soc: 0.5
+  # ── 合成数据参数（阶段 1） ──
+  synthetic:
+    n_samples: 10000
+    state_dim: 80
+    action_dim: 32
+
+# ── 多算法负荷预测基线（比赛实验） ────────────────────────────
+tcn:
+  history_len: 72
+  forecast_horizon: 48
+  channels: 64
+  dropout: 0.1
+  learning_rate: 0.001
+  batch_size: 64
+  max_epochs: 100
+  early_stopping_patience: 12
+  train_ratio: 0.70
+  validation_ratio: 0.15
+
+xgboost:
+  history_len: 72
+  forecast_horizon: 48
+  n_estimators: 250
+  train_ratio: 0.70
+  calibration_ratio: 0.15
+  feature_set: enhanced
+  heating_balance_temperature_c: 18.0
+
+forecast_postprocessing:
+  heating_gate:
+    enabled: true
+    temperature_candidates_c: [10.0, 12.0, 14.0, 15.0, 16.0, 18.0]
+    prediction_candidates_mw: [0.5, 1.0, 2.0, 5.0]
+  conformal:
+    enabled: true
+    nominal_coverage: 0.80
+
+forecast_benchmark:
+  # TRNSYS fixture only has observed meteorology; oracle mode compares load
+  # model architectures under the same future-temperature information set.
+  weather_mode: oracle
+  evaluation_stride_h: 48
+  test_ratio: 0.15

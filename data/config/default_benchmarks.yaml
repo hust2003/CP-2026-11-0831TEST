@@ -1,0 +1,19 @@
+# 基线对比数据默认值——benchmarks.py 的硬编码 fallback 迁移至此。
+# 这些值仅在 techno-economic catalogue（SourceParams）无对应条目时使用。
+
+# 热源效率 [0,1]：catalogue 无 efficiency 字段时按技术类型查表。
+efficiency:
+  coal_chp: 0.85
+  gas_boiler: 0.92
+  biomass_boiler: 0.85
+  # 缺省（未知技术）：1.0（无效率损失）
+  default: 1.0
+
+# 直接排放因子 [tCO2/MWh]：catalogue 无 emission_factor 时按技术类型查表。
+# 注意：电网电热源（electric boiler / heat pump）排放按 grid_ef/η 计算，
+# 不走此表（参见 benchmarks.py 的 _is_grid_electric 分支）。
+emission_factor:
+  coal_chp: 0.34
+  gas_boiler: 0.20
+  # 缺省（未知技术）：0.0（零排放）
+  default: 0.0

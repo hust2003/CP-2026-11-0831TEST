@@ -1,0 +1,34 @@
+# OPTICS 三级递阶分区参数（composer/zone_partition.py 读取，带模块常量默认值回退）
+# 默认值与当前硬编码完全一致 → 真实城市 compose 产物不变
+#
+# 三级层级（Phase 1: composer 输出 station_id / zone_id / super_zone_id）:
+#   station     原子单元 ~200 栋 = 1 换热站 + 1 二次网
+#   zone        规划单元 ~2000 栋 = ~10 station
+#   super_zone  LP 单元   ~10000 栋 = ~7 zone
+
+# --- 原子单元（station）---
+station_sizing:
+  buildings_per_station: 200     # 1 station = ~200 栋 = 1 换热站
+  min_stations: 4
+  max_stations: 5000
+
+# --- 规划单元（zone）---
+zone_sizing:
+  buildings_per_zone: 10000      # 超小区目标栋数（recommended_max_zones 沿用）
+  stations_per_zone: 10          # 1 zone = ~10 station
+  min_zones: 4
+  max_zones: 500
+
+# --- LP 单元（super-zone）---
+super_zone_sizing:
+  zones_per_super_zone: 7        # 1 super-zone = ~7 zone ≈ √Z
+  min_super_zones: 4
+  max_super_zones: 100
+
+# --- OPTICS 参数 ---
+optics:
+  min_samples: 20          # OPTICS min_samples
+  xi: 0.05                # OPTICS xi（聚类提取陡峭度阈值）
+  max_eps_m: 3000.0       # OPTICS 最大邻域半径 [m]
+  max_sample_points: 100000 # OPTICS 输入降采样上限
+  anchor_bound_m: 2000.0    # zone 质心→锚点距离诊断阈值 [m]

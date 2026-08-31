@@ -1,0 +1,67 @@
+# 竞赛场景档位规格（scripts/virtual_scenario_gen.py tier_specs() 读取）
+# max_zones=null → 数据驱动（OPTICS 自然分区，不裁剪）
+# candidate_sources=null → 默认按 _DROP_ORDER 裁剪/扩展
+# 供暖季依据 GB 50736-2012 附录A（寒冷 11-01→03-31 约 100-122 天）
+
+virtual-north-001:
+  max_zones: 5
+  n_sources: 7
+  seed: 42
+  heating_season: {start: "11-01", end: "03-31"}
+  existing_sources: {coal_chp: 300.0, gas_boiler: 200.0}
+  existing_first: true
+  candidate_sources:
+    - coal_chp
+    - gas_boiler
+    - coal_boiler
+    - air_source_hp
+    - electric_boiler
+    - industrial_waste_heat
+
+virtual-smallcity-001:
+  max_zones: 3
+  n_sources: 4
+  seed: 42
+  heating_season: {start: "11-01", end: "03-31"}
+  existing_sources: {gas_boiler: 100.0}
+  existing_first: true
+  candidate_sources:
+    - gas_boiler
+    - air_source_hp
+    - electric_boiler
+    - biomass_boiler
+
+virtual-south-001:
+  max_zones: 4
+  n_sources: 4
+  seed: 42
+  heating_season: {start: "12-01", end: "02-28"}
+  existing_sources: {}
+  existing_first: false
+  candidate_sources:
+    - air_source_hp
+    - water_source_hp
+    - electric_boiler
+    - solar_thermal
+
+# 赛题一点名技术：工业余热 + 跨季节储热（与 north-001 同基座/同既有，差异 = +余热储热）
+virtual-north-waste-001:
+  max_zones: 5
+  n_sources: 8
+  seed: 42
+  heating_season: {start: "11-01", end: "03-31"}
+  existing_sources: {coal_chp: 300.0, gas_boiler: 200.0}
+  existing_first: true
+  allow_storage_investment: true
+  include_summer_periods: true
+  waste_heat_max_mw: 100.0
+  storage_overrides: {pit_storage: {capacity_MWh: 50000.0}}
+  candidate_sources:
+    - coal_chp
+    - gas_boiler
+    - coal_boiler
+    - air_source_hp
+    - electric_boiler
+    - industrial_waste_heat
+    - biomass_boiler
+    - solar_thermal

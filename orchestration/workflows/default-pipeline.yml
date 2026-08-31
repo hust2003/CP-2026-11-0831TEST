@@ -1,0 +1,22 @@
+name: default-pipeline
+description: 默认全链接（投资 → 运行 → 物化 → MPC 循环）
+
+# 分解策略选择（按优先级）：
+# 1. params.decomposition_strategy 显式指定
+# 2. 未指定 → 默认 benders_cg（全局最优保证）
+# 可选值：per_zone | benders_cg | hypergraph_then_district | standard
+
+stages:
+  - id: investment
+    params:
+      # decomposition_strategy: per_zone | benders_cg | hypergraph_then_district
+      # 不指定 → 自动选择
+  - id: operation
+    depends_on: [investment]
+  - id: materialize
+    depends_on: [operation]
+  - id: closed_loop
+    depends_on: [materialize]
+    params:
+      n_steps: 24
+      mode: lp

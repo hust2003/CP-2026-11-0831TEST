@@ -1,0 +1,37 @@
+# 分解策略数值参数——阈值、超时、迭代次数。
+# 修改后立即生效，无需重启。
+# 这些值仅在 config 未提供对应字段时作为兜底；config 优先。
+
+# ── 策略选择阈值（adaptive.py） ──
+thresholds:
+  # standard 路径的 zone 数上限（含）。≤ 此值 → standard
+  standard_max_zones: 8
+  # district 路径的 zone 数下限（含）。≥ 此值 → district（或被 per-zone 覆盖）
+  district_min_zones: 16
+  # per-zone 分解阈值。> 此值 → per-zone（单大模型不可解）
+  per_zone_min_zones: 12
+
+# ── 列生成（column_generation.py） ──
+column_generation:
+  max_iter: 100        # 最大列生成迭代次数
+  tol: 1e-6          # 收敛容差（reduced cost 阈值）
+
+# ── Benders 分解（benders_decomposition.py） ──
+benders:
+  max_iter: 50         # 最大 Benders 迭代次数
+  tol: 0.0001       # 收敛容差（最优性间隙）
+
+# ── 求解器（solver.py） ──
+solver:
+  timeout_s: 600       # HiGHS 时限 [s]
+  method: ipm          # HiGHS 求解器方法（ipm / simplex）
+  threads: 8           # HiGHS 线程数
+
+# ── 逐 zone 分解（per_zone.py） ──
+per_zone:
+  solver_timeout_s: 120  # 单 zone LP 时限 [s]
+  threads: 1             # 单 zone LP 线程数
+
+# ── 典型日聚类（evaluation.py） ──
+temporal:
+  n_typical_days: 12    # 典型日聚类数（K-medoids K）

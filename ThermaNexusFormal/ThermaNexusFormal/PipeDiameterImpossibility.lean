@@ -1,0 +1,4 @@
+-- Formalization of docs/derivations/architecture/D3-pipe-diameter-fixed-parameter.md
+-- Proposition 1: no model can simultaneously satisfy (a) continuous diameter variable,
+--                (b) Darcy-Weisbach physics (ΔP ∝ D⁻⁵), (c) LP framework
+-- Tier 2 — requires formalization of "LP framework" definition

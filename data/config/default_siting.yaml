@@ -1,0 +1,20 @@
+# 热源站选址数据默认值——siting_source.py 的硬编码 fallback 迁移至此。
+# 这些值仅在 techno-economic catalogue（SourceParams.capex/opex）无条目时使用。
+
+# 年化单位造价 [CNY/kW/year]：catalogue 无 capex/opex 时按技术类型查表。
+# 计算式：capex_CNY_per_kW × CRF + opex_fixed_CNY_per_kW_year（catalogue 路径）；
+# 此表为 catalogue 缺失时的简化兜底。
+annual_cost_per_kw:
+  coal_chp: 800.0
+  gas_boiler: 400.0
+  air_source_hp: 600.0
+  water_source_hp: 700.0
+  solar_thermal: 500.0
+  industrial_waste_heat: 300.0
+  biomass_boiler: 550.0
+  electric_boiler: 350.0
+  # 缺省（未知技术）：500.0
+  default: 500.0
+
+# 流量估算兜底 [MW]：zone 无 flow_estimates 时的默认值。
+default_zone_flow_mw: 100.0

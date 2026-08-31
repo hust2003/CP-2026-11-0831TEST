@@ -1,0 +1,81 @@
+# Scenario Builder — tunable fallback defaults.
+# Used by thermanexus/forge/scenario_builder.py when a city's meta.json
+# does not provide a given price or a climate zone is unspecified.
+# Modify freely — these are user-facing knobs, not code constants.
+
+discount_rate: 0.05
+grid_emission_factor_tCO2_per_MWh: 0.5817
+carbon_price_CNY_per_tCO2: 80.0   # 全国碳市场均价 ~80 CNY/tCO2（2025-26 参考价，可调）。
+                                  # 设为 0 可退回到无碳税行为。非零值激活 objectives.py 碳税项。
+                                  # 注意：契约层回退默认（场景 JSON 未指定时）在
+                                  # contracts/config_defaults.py = 0.0——值不同是
+                                  # 语义分层（装配默认 vs 契约回退），非漂移。
+
+fuel_prices:
+  natural_gas_CNY_per_MWh: 300.0
+  biomass_CNY_per_MWh: 200.0
+  coal_CNY_per_MWh: 120.0
+
+electricity_price_CNY_per_MWh: 650.0
+
+# 候选管段兜底内径 [mm]：仅当按设计负荷选径失败（如 zone 设计负荷不可推）
+# 时在显式告警后使用（backlog #4——无 diameter_mm 列的候选管由
+# MultiZoneBuilder 按经济比摩阻选径，不再静默填充）。
+default_pipe_diameter_mm: 300.0
+
+archetype_mapping:
+  u_wall_threshold: 0.8
+  heavy_eras:
+    - pre-1980
+    - 1980-2000
+  light_eras:
+    - post-2015
+
+heating_season:
+  严寒:
+    start: "10-15"
+    end: "04-15"
+  寒冷:
+    start: "11-01"
+    end: "03-31"
+  夏热冬冷:
+    start: "12-01"
+    end: "02-28"
+  夏热冬暖:
+    start: "none"
+    end: "none"
+  温和:
+    start: "none"
+    end: "none"
+
+technologies:
+  default_enabled_sources:
+    - coal_chp
+    - gas_boiler
+    - air_source_hp
+    - solar_thermal
+    - biomass_boiler
+    - electric_boiler
+  default_enabled_storage:
+    - water_tank
+    - pit_storage
+
+# 利旧评分权重（reuse_scoring）——默认等权 0.25，归一化 Σw = 1。
+# 场景 JSON 可覆盖；显式设置某维度后按相对比例归一化（未设置维度按默认 0.25 参与）。
+reuse_scoring:
+  spatial_weight: 0.25
+  temporal_weight: 0.25
+  temperature_weight: 0.25
+  economic_weight: 0.25
+
+# 管网投资决策成本参数（forge 层 build/not-build 二元判据，简化模型）：
+# 成本 = fixed_cost_CNY + variable_cost_CNY_per_m × 长度 [CNY]。
+# 不与具体 DN 管径规格绑定（复杂 SOS2 管容成本模型保留在
+# optimization/constraints/_pipe_cost.py，用于运行期管径选型）。
+# renewable_unit_cost_CNY_per_MW / central_marginal_cost_CNY_per_MW 为决策判据
+# 中本地分布式 vs 中心集中的单位容量成本比较基准。
+pipe_investment:
+  fixed_cost_CNY: 50000.0          # 单管固定基价 [CNY]（截距：勘察/阀门/施工准备）
+  variable_cost_CNY_per_m: 500.0   # 变动成本系数 [CNY/m]（沟槽/管材/回填）
+  renewable_unit_cost_CNY_per_MW: 800000.0   # 本地可再生能源单位容量成本 [CNY/MW]
+  central_marginal_cost_CNY_per_MW: 50000.0   # 中心边际供热成本 [CNY/MW]

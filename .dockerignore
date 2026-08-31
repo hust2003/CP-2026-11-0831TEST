@@ -1,0 +1,92 @@
+# ── Version control ──────────────────────────────────────────────
+.git
+.gitignore
+.gitattributes
+.github
+
+# ── Python ──────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+venv/
+*.egg
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.coverage.*
+*.so
+
+# ── Node.js ─────────────────────────────────────────────────────
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# ── Environment & secrets ───────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── IDE ─────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Project-specific (large binaries / generated) ───────────────
+models/*.onnx
+models/*.pt
+models/*.onnx.data
+*.onnx.data
+checkpoints/
+logs/
+data/composed/
+data/processed/cmab/
+data/external/
+data/derived/
+!data/derived/README.md
+
+# ── Docs (generated) ────────────────────────────────────────────
+docs/api/
+
+# ── Tests (not needed in production image) ──────────────────────
+tests/
+orchestration/tests/
+
+# ── CI / CD ─────────────────────────────────────────────────────
+.dockerignore
+docker-compose*.yml
+Dockerfile*
+.github/
+
+# ── Misc ────────────────────────────────────────────────────────
+*.bak
+*.ris
+ref/literature/fulltext/
+ref/literature/retrieval/
+tmp_wiki_reports/
+reports/**/*.pdf
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+*.run.xml
+texput.*
+demo/output/

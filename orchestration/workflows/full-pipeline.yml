@@ -1,0 +1,54 @@
+# 端到端完整管线：程序化城市 → 既有资产 → 优化 → MPC
+# 用法：POST /pipeline/run-workflow/full-pipeline  {"scenario_id": "virtual-north-001"}
+#
+# 配置继承：每个 stage 的 params 覆盖 defaults.yaml 同名参数
+# legacy 配置路径在 workflow 中声明式指定（可在不同 workflow 中覆盖）
+
+name: full-pipeline
+description: 端到端完整管线（程序化城市 → 既有资产 → 优化 → MPC）
+
+stages:
+  # ── 数据准备层 ──────────────────────────────────────────
+  - id: procedural_city
+    description: 程序化城市生成（6 Stage，无真实 GIS 数据）
+    params:
+      preset: medium                    # 引用 data/config/virtual/procedural_presets.yaml
+      # grid_shape: [512, 512]         # 可选覆盖
+      # resolution_m: 30.0
+
+  - id: compose
+    description: compose_city 12 步管线（建筑/道路/分区/气象/价格）
+    depends_on: [procedural_city]
+
+  - id: legacy
+    description: 既有的热源/管网/换热站生成
+    depends_on: [compose]
+    params:
+      legacy_yaml: data/config/legacy/legacy.yaml         # ← 配置路径声明式指定
+      defaults_yaml: data/config/legacy/defaults.yaml
+
+  - id: forge
+    description: ScenarioModel 装配 + 持久化 scenario.json
+    depends_on: [legacy]
+
+  # ── 优化层 ──────────────────────────────────────────────
+  - id: investment
+    description: 投资 LP（含分解策略选择）
+    depends_on: [forge]
+    # params:
+    #   decomposition_strategy: benders_cg  # 可选：per_zone | benders_cg | hypergraph_then_district
+
+  - id: operation
+    description: 运行 LP（全时序）
+    depends_on: [investment]
+
+  - id: materialize
+    description: derived 物化（MPC 输入准备）
+    depends_on: [operation]
+
+  - id: closed_loop
+    description: MPC 闭环（滚动时域 + 观测回喂）
+    depends_on: [materialize]
+    params:
+      n_steps: 24
+      mode: lp

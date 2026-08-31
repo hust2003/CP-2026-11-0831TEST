@@ -1,0 +1,226 @@
+@import "tailwindcss";
+/* ── next-themes: class strategy (`.dark` on <html>) ── */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ── Design tokens: 精工浅灰 (Refined Light) ──
+   Default = LIGHT（亮色优先）。`.dark` 切换为深色模式。
+   组件一律用语义工具类（bg-surface, text-muted …），翻转只改这些 custom-properties。
+   强调色：深红 #dc2626（主）/ 墨绿 #059669（辅）——呼应供热主题同时保持精冷静。 */
+:root {
+  /* 冷中性灰底 — 精冷静感，非临床白 */
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;     /* raised inner element */
+  --surface-hover: #e2e8f0; /* hover / active raised state */
+  --foreground: #0f172a;    /* slate-900 ink */
+  --muted: #64748b;         /* slate-500 — muted / secondary text */
+  --border: #e2e8f0;        /* slate-200 — standard border */
+  --border-strong: #cbd5e1; /* slate-300 — stronger / hover border */
+  --accent: #dc2626;        /* red-600 — deep red primary */
+  --accent-2: #059669;       /* emerald-600 — ink green secondary */
+  --accent-soft: #fef2f2;   /* red-50 — accent tint for badges / selection */
+  --on-accent: #ffffff;     /* text on a filled accent button */
+
+  /* 精细阴影系统 */
+  --shadow-sm: 0 1px 2px 0 rgb(15 23 42 / 0.05);
+  --shadow-md: 0 4px 8px -2px rgb(15 23 42 / 0.08), 0 2px 4px -2px rgb(15 23 42 / 0.04);
+  --shadow-lg: 0 12px 24px -4px rgb(15 23 42 / 0.08), 0 4px 8px -4px rgb(15 23 42 / 0.04);
+
+  --font-body: "var(--font-inter)", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-display: "var(--font-inter)", "PingFang SC", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+}
+
+.dark {
+  /* 深空暗色 */
+  --background: #020617;    /* slate-950 */
+  --surface: #0f172a;       /* slate-900 */
+  --surface-2: #1e293b;     /* slate-800 */
+  --surface-hover: #334155; /* slate-700 */
+  --foreground: #e2e8f0;    /* slate-200 */
+  --muted: #64748b;         /* slate-500 */
+  --border: #1e293b;        /* slate-800 */
+  --border-strong: #334155; /* slate-700 */
+  --accent: #ef4444;        /* red-500 */
+  --accent-2: #10b981;       /* emerald-500 */
+  --accent-soft: #7f1d1d;   /* red-900 */
+  --on-accent: #ffffff;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 8px -2px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.2);
+  --shadow-lg: 0 12px 24px -4px rgb(0 0 0 / 0.4), 0 4px 8px -4px rgb(0 0 0 / 0.2);
+}
+
+/* ── Register tokens as Tailwind v4 color utilities ──
+   => bg-surface, text-muted, border-accent, bg-accent-soft, etc. */
+/* ── Register tokens as Tailwind v4 color utilities ──
+   => bg-surface, text-muted, border-accent, bg-accent-soft, etc.
+   Tailwind v4 also auto-generates from-{color} / to-{color} / via-{color}
+   gradient stops, so `from-surface` and `to-background` resolve too. */
+@theme {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-hover: var(--surface-hover);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+}
+
+/* ── Base ── */
+body {
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+/* ── Selection ── */
+::selection {
+  background: var(--accent-soft);
+  color: var(--foreground);
+}
+
+/* ── Focus ring ── */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ── Keyframes: 入场动效系统 ── */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-scale {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes count-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* ── Utility classes ── */
+.animate-fade-in-up {
+  animation: fade-in-up 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-in-scale {
+  animation: fade-in-scale 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-count-up {
+  animation: count-up 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2s ease-in-out infinite;
+}
+
+/* 交错 delay工具类（内联 style 覆盖 --delay） */
+.stagger-children > * {
+  opacity: 0;
+  animation: fade-in-up 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-fill-mode: forwards;
+}
+.stagger-children > *:nth-child(1) { animation-delay: 0ms; }
+.stagger-children > *:nth-child(2) { animation-delay: 60ms; }
+.stagger-children > *:nth-child(3) { animation-delay: 120ms; }
+.stagger-children > *:nth-child(4) { animation-delay: 180ms; }
+.stagger-children > *:nth-child(5) { animation-delay: 240ms; }
+.stagger-children > *:nth-child(6) { animation-delay: 300ms; }
+.stagger-children > *:nth-child(7) { animation-delay: 360ms; }
+.stagger-children > *:nth-child(8) { animation-delay: 420ms; }
+
+/* Reusable card surface — 带微妙阴影 */
+.card {
+  border-radius: 0.75rem;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+/* 数值强调（KPI 用） */
+.stat-value {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+/* 错误框通用样式 */
+.error-box {
+  border-radius: 0.5rem;
+  border: 1px solid var(--accent);
+  background-color: color-mix(in srgb, var(--accent-soft) 40%, transparent);
+  padding: 1rem;
+  color: var(--accent);
+}

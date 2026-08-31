@@ -1,0 +1,14 @@
+name: full-analysis
+description: 全分析（投资 → 运行 → 物化 + Pareto + 敏感性并行）
+stages:
+  - id: investment
+  - id: operation
+    depends_on: [investment]
+  - id: materialize
+    depends_on: [operation]
+  - id: pareto
+    depends_on: [operation]
+    params:
+      n_points: 5
+  - id: sensitivity
+    depends_on: [materialize]

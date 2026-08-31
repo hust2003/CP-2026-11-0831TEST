@@ -1,0 +1,21 @@
+name: advanced-optimization
+description: 高级优化——可配置分解策略（per-zone / Benders+CG / cascaded / standard）
+
+# 策略选择方式：
+# 1. 显式指定 params.decomposition_strategy（优先级最高）
+# 2. 未指定时自动选择（基于 zone 数 + adaptive 配置）
+
+stages:
+  - id: investment
+    description: 投资 LP（策略可配置）
+    params:
+      # decomposition_strategy: per_zone    # 逐 zone 分解（大规模，快速近似）
+      # decomposition_strategy: benders_cg # Benders+列生成（中等规模，全局最优）
+      # decomposition_strategy: hypergraph_then_district  # 超图+按区（多尺度耦合）
+      # 不指定 → 自动选择（基于 zone 数）
+
+  - id: operation
+    depends_on: [investment]
+
+  - id: materialize
+    depends_on: [operation]
